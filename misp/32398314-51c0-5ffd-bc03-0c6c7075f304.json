@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1795903658",
-  "publish_timestamp": "1795903658",
+  "timestamp": "1795907254",
+  "publish_timestamp": "1795907254",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -132,24 +132,6 @@
     "first_seen": "2026-10-22T20:59:58+00:00",
     "last_seen": "2026-11-28T18:36:31+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-11-28T18:36:31Z; expires 2026-12-12T18:36:31Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "1ea75fe6-f384-5971-91ce-df8a2f78fd0c",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "139.196.74.76",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1795709251",
-    "first_seen": "2026-10-18T06:57:29+00:00",
-    "last_seen": "2026-11-26T15:42:53+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-11-26T15:42:53Z; expires 2026-12-10T15:42:53Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -708,24 +690,6 @@
     "first_seen": "2026-10-22T20:59:58+00:00",
     "last_seen": "2026-11-28T18:36:31+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-11-28T18:36:31Z; expires 2026-12-12T18:36:31Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "27f07e09-315e-5863-9c91-e014f98fc5e3",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "139.196.74.76|2026",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1795709251",
-    "first_seen": "2026-10-18T06:57:29+00:00",
-    "last_seen": "2026-11-26T15:42:53+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-11-26T15:42:53Z; expires 2026-12-10T15:42:53Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1410,6 +1374,24 @@
     "first_seen": "2026-11-07T23:19:00+00:00",
     "last_seen": "2026-11-19T08:06:40+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-11-19T08:06:40Z; expires 2026-12-03T08:06:40Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "1ea75fe6-f384-5971-91ce-df8a2f78fd0c",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "139.196.74.76",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1795907254",
+    "first_seen": "2026-10-18T06:57:29+00:00",
+    "last_seen": "2026-11-26T15:42:53+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-11-26T15:42:53Z; expires 2026-12-10T15:42:53Z; no longer observed since 2026-11-28T23:07:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2400,6 +2382,24 @@
     "first_seen": "2026-11-07T23:19:00+00:00",
     "last_seen": "2026-11-19T08:06:40+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-11-19T08:06:40Z; expires 2026-12-03T08:06:40Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "27f07e09-315e-5863-9c91-e014f98fc5e3",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "139.196.74.76|2026",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1795907254",
+    "first_seen": "2026-10-18T06:57:29+00:00",
+    "last_seen": "2026-11-26T15:42:53+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-11-26T15:42:53Z; expires 2026-12-10T15:42:53Z; no longer observed since 2026-11-28T23:07:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

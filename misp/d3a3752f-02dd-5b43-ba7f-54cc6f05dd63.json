@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796083664",
-  "publish_timestamp": "1796083664",
+  "timestamp": "1796087279",
+  "publish_timestamp": "1796087279",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -163,6 +163,24 @@
     ]
    },
    {
+    "uuid": "b6dbc22d-0a42-5527-9705-2ead4499495a",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "108.216.43.217",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796087279",
+    "first_seen": "2026-10-29T17:52:48+00:00",
+    "last_seen": "2026-12-01T00:51:30+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:51:30Z; expires 2026-12-15T00:51:30Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "6274bc0a-80de-5d29-82f1-764d49a5ab2e",
     "type": "ip-dst",
     "category": "Network activity",
@@ -206,10 +224,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-10-29T22:47:24+00:00",
-    "last_seen": "2026-11-30T17:37:03+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:37:03Z; expires 2026-12-14T17:37:03Z",
+    "last_seen": "2026-12-01T00:49:57+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:49:57Z; expires 2026-12-15T00:49:57Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -260,10 +278,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-11-08T20:03:26+00:00",
-    "last_seen": "2026-11-30T17:54:22+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:54:22Z; expires 2026-12-14T17:54:22Z",
+    "last_seen": "2026-12-01T00:51:30+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:51:30Z; expires 2026-12-15T00:51:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1502,10 +1520,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-11-15T00:17:51+00:00",
-    "last_seen": "2026-11-30T17:37:03+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:37:03Z; expires 2026-12-14T17:37:03Z",
+    "last_seen": "2026-12-01T00:38:09+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:38:09Z; expires 2026-12-15T00:38:09Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1556,10 +1574,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-09-14T17:03:21+00:00",
-    "last_seen": "2026-11-30T17:37:03+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:37:03Z; expires 2026-12-14T17:37:03Z",
+    "last_seen": "2026-12-01T00:37:33+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:37:33Z; expires 2026-12-15T00:37:33Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1844,10 +1862,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-11-07T02:14:47+00:00",
-    "last_seen": "2026-11-30T17:54:22+00:00",
-    "comment": "QuasarRAT c2; confidence 80; last verified live 2026-11-30T17:54:22Z; expires 2026-12-14T17:54:22Z; cluster FM-C-0473",
+    "last_seen": "2026-12-01T00:51:30+00:00",
+    "comment": "QuasarRAT c2; confidence 80; last verified live 2026-12-01T00:51:30Z; expires 2026-12-15T00:51:30Z; cluster FM-C-0473",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2035,6 +2053,24 @@
     ]
    },
    {
+    "uuid": "0c4c0b17-3faf-54dd-bab7-8ce802c3fb0c",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "108.216.43.217|4782",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796087279",
+    "first_seen": "2026-10-29T17:52:48+00:00",
+    "last_seen": "2026-12-01T00:51:30+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:51:30Z; expires 2026-12-15T00:51:30Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "c7af8b29-e724-545b-85b9-4050489c4eb1",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -2078,10 +2114,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-10-29T22:47:24+00:00",
-    "last_seen": "2026-11-30T17:37:03+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:37:03Z; expires 2026-12-14T17:37:03Z",
+    "last_seen": "2026-12-01T00:49:57+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:49:57Z; expires 2026-12-15T00:49:57Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2132,10 +2168,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-11-08T20:03:26+00:00",
-    "last_seen": "2026-11-30T17:54:22+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:54:22Z; expires 2026-12-14T17:54:22Z",
+    "last_seen": "2026-12-01T00:51:30+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:51:30Z; expires 2026-12-15T00:51:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3446,10 +3482,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-11-15T00:17:51+00:00",
-    "last_seen": "2026-11-30T17:37:03+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:37:03Z; expires 2026-12-14T17:37:03Z",
+    "last_seen": "2026-12-01T00:38:09+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:38:09Z; expires 2026-12-15T00:38:09Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3500,10 +3536,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-10-01T07:47:30+00:00",
-    "last_seen": "2026-11-30T17:37:03+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-30T17:37:03Z; expires 2026-12-14T17:37:03Z",
+    "last_seen": "2026-12-01T00:37:33+00:00",
+    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-12-01T00:37:33Z; expires 2026-12-15T00:37:33Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3806,10 +3842,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796062056",
+    "timestamp": "1796087279",
     "first_seen": "2026-11-09T08:09:37+00:00",
-    "last_seen": "2026-11-30T17:54:22+00:00",
-    "comment": "QuasarRAT c2; confidence 80; last verified live 2026-11-30T17:54:22Z; expires 2026-12-14T17:54:22Z; cluster FM-C-0473",
+    "last_seen": "2026-12-01T00:51:30+00:00",
+    "comment": "QuasarRAT c2; confidence 80; last verified live 2026-12-01T00:51:30Z; expires 2026-12-15T00:51:30Z; cluster FM-C-0473",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3918,24 +3954,6 @@
     "first_seen": "2026-11-15T22:12:42+00:00",
     "last_seen": "2026-11-29T19:40:33+00:00",
     "comment": "QuasarRAT c2; confidence 80; last verified live 2026-11-26T08:42:26Z; expires 2026-12-13T19:40:33Z; no longer observed since 2026-11-28T16:07:38Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "b6dbc22d-0a42-5527-9705-2ead4499495a",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "108.216.43.217",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795464459",
-    "first_seen": "2026-10-29T17:52:48+00:00",
-    "last_seen": "2026-11-13T17:02:54+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-13T17:02:54Z; expires 2026-11-27T17:02:54Z; no longer observed since 2026-11-23T20:07:39Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -5736,24 +5754,6 @@
     "first_seen": "2026-11-15T22:12:42+00:00",
     "last_seen": "2026-11-29T19:40:33+00:00",
     "comment": "QuasarRAT c2; confidence 80; last verified live 2026-11-26T08:42:26Z; expires 2026-12-13T19:40:33Z; no longer observed since 2026-11-28T16:07:38Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "0c4c0b17-3faf-54dd-bab7-8ce802c3fb0c",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "108.216.43.217|4782",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795464459",
-    "first_seen": "2026-10-29T17:52:48+00:00",
-    "last_seen": "2026-11-13T17:02:54+00:00",
-    "comment": "QuasarRAT c2; confidence 85; last verified live 2026-11-13T17:02:54Z; expires 2026-11-27T17:02:54Z; no longer observed since 2026-11-23T20:07:39Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

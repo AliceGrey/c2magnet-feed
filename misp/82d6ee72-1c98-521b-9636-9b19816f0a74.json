@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796231257",
-  "publish_timestamp": "1796231257",
+  "timestamp": "1796234855",
+  "publish_timestamp": "1796234855",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -113,10 +113,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796209657",
+    "timestamp": "1796234855",
     "first_seen": "2026-09-30T05:07:07+00:00",
-    "last_seen": "2026-12-02T10:55:04+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-02T10:55:04Z; expires 2026-12-16T10:55:04Z",
+    "last_seen": "2026-12-02T17:31:17+00:00",
+    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-02T17:31:17Z; expires 2026-12-16T17:31:17Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -221,10 +221,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796209657",
+    "timestamp": "1796234855",
     "first_seen": "2026-09-30T04:07:06+00:00",
-    "last_seen": "2026-12-02T10:31:16+00:00",
-    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-02T10:31:16Z; expires 2026-12-16T10:31:16Z; cluster FM-C-0450",
+    "last_seen": "2026-12-02T17:31:17+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-02T17:31:17Z; expires 2026-12-16T17:31:17Z; cluster FM-C-0450",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -599,10 +599,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796209657",
+    "timestamp": "1796234855",
     "first_seen": "2026-09-30T05:07:07+00:00",
-    "last_seen": "2026-12-02T10:55:04+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-02T10:55:04Z; expires 2026-12-16T10:55:04Z",
+    "last_seen": "2026-12-02T17:31:17+00:00",
+    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-02T17:31:17Z; expires 2026-12-16T17:31:17Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -707,10 +707,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796209657",
+    "timestamp": "1796234855",
     "first_seen": "2026-09-30T04:07:06+00:00",
-    "last_seen": "2026-12-02T10:31:16+00:00",
-    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-02T10:31:16Z; expires 2026-12-16T10:31:16Z; cluster FM-C-0450",
+    "last_seen": "2026-12-02T17:31:17+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-02T17:31:17Z; expires 2026-12-16T17:31:17Z; cluster FM-C-0450",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1420,24 +1420,6 @@
     ]
    },
    {
-    "uuid": "1c9e9b3d-d9f0-5ac9-9102-c6d41ec091fe",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "92.119.158.248",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1793639260",
-    "first_seen": "2026-10-21T21:49:56+00:00",
-    "last_seen": "2026-10-31T03:31:50+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-10-31T03:31:50Z; expires 2026-11-14T03:31:50Z; no longer observed since 2026-11-02T17:07:40Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "baf4eda3-28ff-57e5-a4f9-f42ddb886d47",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -1827,24 +1809,6 @@
     "first_seen": "2026-10-11T20:45:40+00:00",
     "last_seen": "2026-11-10T04:31:54+00:00",
     "comment": "DinDoor c2; confidence 90; last verified live 2026-11-10T04:31:54Z; expires 2026-11-24T04:31:54Z; no longer observed since 2026-11-23T15:07:40Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "c848d3b2-8760-5b92-b7e0-c73a49e010d1",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "92.119.158.248|80",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1793639260",
-    "first_seen": "2026-10-21T21:49:56+00:00",
-    "last_seen": "2026-10-31T03:31:50+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-10-31T03:31:50Z; expires 2026-11-14T03:31:50Z; no longer observed since 2026-11-02T17:07:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

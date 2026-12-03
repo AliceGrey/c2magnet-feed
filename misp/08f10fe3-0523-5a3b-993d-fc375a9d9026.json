@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796314061",
-  "publish_timestamp": "1796314061",
+  "timestamp": "1796317919",
+  "publish_timestamp": "1796317919",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -35,10 +35,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796314061",
+    "timestamp": "1796317919",
     "first_seen": "2026-11-15T04:56:45+00:00",
-    "last_seen": "2026-12-03T13:39:37+00:00",
-    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T13:34:20Z; expires 2026-12-17T13:39:37Z",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -100,6 +100,24 @@
     ]
    },
    {
+    "uuid": "a06e969b-849a-51ec-b769-a450f1bd98e2",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "206.245.153.245",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-02T23:06:02+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "3c4a0d02-63c1-5717-934d-573a59832d61",
     "type": "ip-dst",
     "category": "Network activity",
@@ -143,10 +161,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796292469",
+    "timestamp": "1796317919",
     "first_seen": "2026-10-05T05:07:16+00:00",
-    "last_seen": "2026-12-03T09:47:50+00:00",
-    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T09:47:50Z; expires 2026-12-17T09:47:50Z",
+    "last_seen": "2026-12-03T16:57:44+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:57:44Z; expires 2026-12-17T16:57:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "23aa9529-f396-5216-a17b-cbe39d6d6ee4",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "61.110.5.174",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-02T02:21:58+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -165,6 +201,78 @@
     "first_seen": "2026-11-20T02:48:32+00:00",
     "last_seen": "2026-12-03T13:34:20+00:00",
     "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T13:34:20Z; expires 2026-12-17T13:34:20Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "d5d76518-1008-5f61-ab27-da9c509fd040",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "102.204.223.218|8080",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-03T13:39:37+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "afaf67a8-45d5-5a32-90c9-b5760324adb6",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "102.204.223.218|8123",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-03T07:22:40+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "e7f3042f-0b6a-5cec-831b-e4c9f28f0bd0",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "102.204.223.218|9001",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-03T07:22:32+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "3459f34c-52c5-5300-83f5-7e3a24d45e68",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "102.204.223.218|9777",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-03T08:24:58+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -334,6 +442,24 @@
     ]
    },
    {
+    "uuid": "c0917a83-fb09-50a8-9d64-130df770b2e2",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "206.245.153.245|19324",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-02T23:06:02+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "48554a58-0402-5489-bf82-26ac5ff2574a",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -467,10 +593,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796292469",
+    "timestamp": "1796317919",
     "first_seen": "2026-10-05T05:07:16+00:00",
-    "last_seen": "2026-12-03T09:47:50+00:00",
-    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T09:47:50Z; expires 2026-12-17T09:47:50Z",
+    "last_seen": "2026-12-03T16:57:44+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:57:44Z; expires 2026-12-17T16:57:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "d9346fc1-f3b4-50af-8a7d-5a6d58e591da",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "61.110.5.174|8080",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796317919",
+    "first_seen": "2026-12-02T02:21:58+00:00",
+    "last_seen": "2026-12-03T16:21:12+00:00",
+    "comment": "JAR Staging ost; confidence 80; last verified live 2026-12-03T16:21:12Z; expires 2026-12-17T16:21:12Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

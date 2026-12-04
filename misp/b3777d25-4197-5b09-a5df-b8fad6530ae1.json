@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796378847",
-  "publish_timestamp": "1796378847",
+  "timestamp": "1796382452",
+  "publish_timestamp": "1796382452",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -132,24 +132,6 @@
     "first_seen": "2026-09-30T16:07:22+00:00",
     "last_seen": "2026-12-04T04:36:34+00:00",
     "comment": "VenomRAT c2; confidence 85; last verified live 2026-12-04T04:36:34Z; expires 2026-12-18T04:36:34Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "3c6671b8-bb18-5ac8-92ad-20d50be13f36",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "81.70.105.7",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796184552",
-    "first_seen": "2026-09-30T16:07:22+00:00",
-    "last_seen": "2026-12-02T03:35:57+00:00",
-    "comment": "VenomRAT c2; confidence 85; last verified live 2026-12-02T03:35:57Z; expires 2026-12-16T03:35:57Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -294,24 +276,6 @@
     "first_seen": "2026-09-30T16:07:22+00:00",
     "last_seen": "2026-12-04T04:36:34+00:00",
     "comment": "VenomRAT c2; confidence 85; last verified live 2026-12-04T04:36:34Z; expires 2026-12-18T04:36:34Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "5fffe0ea-03ef-5a2c-8bd5-9404ff3da775",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "81.70.105.7|4449",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796184552",
-    "first_seen": "2026-09-30T16:07:22+00:00",
-    "last_seen": "2026-12-02T03:35:57+00:00",
-    "comment": "VenomRAT c2; confidence 85; last verified live 2026-12-02T03:35:57Z; expires 2026-12-16T03:35:57Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -679,6 +643,24 @@
     ]
    },
    {
+    "uuid": "3c6671b8-bb18-5ac8-92ad-20d50be13f36",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "81.70.105.7",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1796382452",
+    "first_seen": "2026-09-30T16:07:22+00:00",
+    "last_seen": "2026-12-02T03:35:57+00:00",
+    "comment": "VenomRAT c2; confidence 85; last verified live 2026-12-02T03:35:57Z; expires 2026-12-16T03:35:57Z; no longer observed since 2026-12-04T11:07:32Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "ea5da4cd-1ad9-5712-b759-e5feedbcfe10",
     "type": "ip-dst",
     "category": "Network activity",
@@ -1014,6 +996,24 @@
     "first_seen": "2026-11-19T12:59:45+00:00",
     "last_seen": "2026-11-21T10:10:14+00:00",
     "comment": "VenomRAT c2; confidence 85; last verified live 2026-11-21T10:10:14Z; expires 2026-12-05T10:10:14Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "5fffe0ea-03ef-5a2c-8bd5-9404ff3da775",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "81.70.105.7|4449",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1796382452",
+    "first_seen": "2026-09-30T16:07:22+00:00",
+    "last_seen": "2026-12-02T03:35:57+00:00",
+    "comment": "VenomRAT c2; confidence 85; last verified live 2026-12-02T03:35:57Z; expires 2026-12-16T03:35:57Z; no longer observed since 2026-12-04T11:07:32Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

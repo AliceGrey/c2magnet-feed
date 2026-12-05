@@ -1,5 +1,5 @@
 # C2Magnet feed: ip:port indicators
-# generated 2026-12-04T23:07:35Z, 6811 entries
+# generated 2026-12-05T00:07:33Z, 6821 entries
 # columns: value  (family, confidence, last_seen as a trailing comment)
 # --- ARTEX
 1.116.125.231:58787  # ARTEX c=80 last_seen=2026-12-04
@@ -468,6 +468,7 @@
 138.68.47.236:443  # ARTEX c=80 last_seen=2026-12-04
 139.155.148.102:18787  # ARTEX c=80 last_seen=2026-12-04
 139.159.195.68:7878  # ARTEX c=80 last_seen=2026-12-04
+139.162.40.118:80  # ARTEX c=80 last_seen=2026-12-04
 139.224.202.214:8787  # ARTEX c=80 last_seen=2026-12-04
 139.59.229.84:8787  # ARTEX c=80 last_seen=2026-12-04
 139.84.208.145:8787  # ARTEX c=80 last_seen=2026-12-04
@@ -1345,7 +1346,6 @@
 39.108.48.11:8080  # ARTEX c=80 last_seen=2026-12-04
 39.109.100.10:39721  # ARTEX c=80 last_seen=2026-12-02
 39.109.100.10:39821  # ARTEX c=80 last_seen=2026-12-04
-39.109.100.11:39721  # ARTEX c=80 last_seen=2026-12-02
 39.109.100.11:39821  # ARTEX c=80 last_seen=2026-12-04
 39.109.100.133:39821  # ARTEX c=80 last_seen=2026-12-04
 39.109.100.214:39721  # ARTEX c=80 last_seen=2026-12-02
@@ -2241,10 +2241,12 @@
 103.48.84.225:443  # AsyncRAT c=85 last_seen=2026-12-04
 103.48.84.225:80  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:1001  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:101  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:102  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:1800  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:1801  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:1802  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:300  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:302  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:303  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:304  # AsyncRAT c=85 last_seen=2026-12-04
@@ -2255,14 +2257,23 @@
 104.243.248.63:3604  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:3605  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:3606  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:401  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:402  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:403  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:404  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:405  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:406  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:407  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:408  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:409  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:410  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:411  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:413  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:415  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:82  # AsyncRAT c=85 last_seen=2026-12-04
 104.243.248.63:83  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:84  # AsyncRAT c=85 last_seen=2026-12-04
+104.243.248.63:85  # AsyncRAT c=85 last_seen=2026-12-04
 107.173.59.121:8580  # AsyncRAT c=85 last_seen=2026-12-04
 130.12.182.209:9456  # AsyncRAT c=85 last_seen=2026-12-04
 147.93.191.75:10200  # AsyncRAT c=85 last_seen=2026-12-04
@@ -3590,7 +3601,6 @@
 3.12.57.9:443  # Havoc c=90 last_seen=2026-12-03
 3.249.143.17:40056  # Havoc c=85 last_seen=2026-12-04
 3.249.143.17:80  # Havoc c=90 last_seen=2026-12-04
-34.234.221.116:443  # Havoc c=90 last_seen=2026-12-02
 41.216.189.153:2096  # Havoc c=85 last_seen=2026-12-04
 47.242.235.242:4433  # Havoc c=85 last_seen=2026-12-04
 47.242.235.242:8443  # Havoc c=85 last_seen=2026-12-04
@@ -3660,6 +3670,7 @@
 160.191.183.147:11601  # Ligolo-ng c=85 last_seen=2026-12-04
 162.0.236.254:443  # Ligolo-ng c=85 last_seen=2026-12-02
 177.124.72.24:11601  # Ligolo-ng c=85 last_seen=2026-12-04
+179.43.150.26:80  # Ligolo-ng c=85 last_seen=2026-12-04
 18.138.40.149:11601  # Ligolo-ng c=85 last_seen=2026-12-04
 18.227.72.50:8443  # Ligolo-ng c=85 last_seen=2026-12-04
 185.244.182.127:11602  # Ligolo-ng c=85 last_seen=2026-12-04
@@ -3794,7 +3805,6 @@
 87.58.197.40:8443  # PureLogs c=90 last_seen=2026-12-04
 88.99.62.149:9045  # PureLogs c=90 last_seen=2026-12-04
 89.106.83.101:8443  # PureLogs c=90 last_seen=2026-12-04
-91.92.120.72:4056  # PureLogs c=90 last_seen=2026-12-02
 # --- PureRAT
 102.165.14.23:56001  # PureRAT c=85 last_seen=2026-12-03
 102.165.14.23:56002  # PureRAT c=85 last_seen=2026-12-03
@@ -4088,7 +4098,7 @@
 166.88.114.43:56002  # PureRAT c=85 last_seen=2026-12-04
 166.88.114.43:56003  # PureRAT c=85 last_seen=2026-12-04
 166.88.96.52:443  # PureRAT c=90 last_seen=2026-12-04
-166.88.96.52:56001  # PureRAT c=85 last_seen=2026-12-03
+166.88.96.52:56001  # PureRAT c=85 last_seen=2026-12-04
 167.17.76.105:56001  # PureRAT c=85 last_seen=2026-12-04
 167.17.76.105:56002  # PureRAT c=85 last_seen=2026-12-04
 167.17.76.105:56003  # PureRAT c=85 last_seen=2026-12-04
@@ -4172,7 +4182,7 @@
 192.144.59.157:56002  # PureRAT c=85 last_seen=2026-12-04
 192.144.59.157:56003  # PureRAT c=85 last_seen=2026-12-04
 192.229.106.30:442  # PureRAT c=85 last_seen=2026-12-04
-192.229.106.30:443  # PureRAT c=85 last_seen=2026-12-03
+192.229.106.30:443  # PureRAT c=85 last_seen=2026-12-04
 192.253.229.14:4443  # PureRAT c=85 last_seen=2026-12-03
 193.142.146.172:443  # PureRAT c=90 last_seen=2026-12-04
 193.142.146.9:443  # PureRAT c=90 last_seen=2026-12-04
@@ -6841,6 +6851,6 @@
 81.70.224.95:32341  # Viper c=80 last_seen=2026-12-04
 # --- WebSocket Skimmer
 185.28.119.234:443  # WebSocket Skimmer c=85 last_seen=2026-12-04
-45.227.255.221:80  # WebSocket Skimmer c=90 last_seen=2026-12-01
+45.227.255.221:80  # WebSocket Skimmer c=90 last_seen=2026-12-04
 45.86.230.236:443  # WebSocket Skimmer c=85 last_seen=2026-12-04
 5.188.86.202:443  # WebSocket Skimmer c=85 last_seen=2026-12-04

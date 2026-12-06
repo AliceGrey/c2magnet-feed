@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796569656",
-  "publish_timestamp": "1796569656",
+  "timestamp": "1796580455",
+  "publish_timestamp": "1796580455",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -88,6 +88,24 @@
     ]
    },
    {
+    "uuid": "95a47650-e0ca-51d7-8bba-954661b4e0d8",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "54.179.24.32",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796580455",
+    "first_seen": "2026-12-06T07:33:13+00:00",
+    "last_seen": "2026-12-06T17:16:11+00:00",
+    "comment": "PoshC2 c2; confidence 95; last verified live 2026-12-06T17:16:11Z; expires 2026-12-20T17:16:11Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "c692a4e6-68e5-57a4-8f6e-a384eff17d71",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -138,6 +156,24 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "292972d8-e9cf-5c01-92e8-25adcc92b97e",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "54.179.24.32|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796580455",
+    "first_seen": "2026-12-06T07:33:13+00:00",
+    "last_seen": "2026-12-06T17:16:11+00:00",
+    "comment": "PoshC2 c2; confidence 95; last verified live 2026-12-06T17:16:11Z; expires 2026-12-20T17:16:11Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
      }
     ]
    },

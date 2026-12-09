@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796792867",
-  "publish_timestamp": "1796792867",
+  "timestamp": "1796796475",
+  "publish_timestamp": "1796796475",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -38,10 +38,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796771253",
+    "timestamp": "1796796475",
     "first_seen": "2026-10-02T08:07:10+00:00",
-    "last_seen": "2026-12-08T22:32:49+00:00",
-    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-08T22:32:49Z; expires 2026-12-22T22:32:49Z",
+    "last_seen": "2026-12-09T05:47:16+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T05:47:16Z; expires 2026-12-23T05:47:16Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -110,10 +110,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796771253",
+    "timestamp": "1796796475",
     "first_seen": "2026-09-30T04:07:09+00:00",
-    "last_seen": "2026-12-08T22:31:44+00:00",
-    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-08T22:31:44Z; expires 2026-12-22T22:31:44Z",
+    "last_seen": "2026-12-09T05:46:44+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T05:46:44Z; expires 2026-12-23T05:46:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -427,6 +427,24 @@
     ]
    },
    {
+    "uuid": "ceeaf772-033c-5126-ab6f-71e5c0a3e2fc",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "85.17.67.232",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796796475",
+    "first_seen": "2026-09-11T17:20:45+00:00",
+    "last_seen": "2026-12-09T05:42:14+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T05:42:14Z; expires 2026-12-23T05:42:14Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "51bfd250-e5d5-5140-a206-09561b7d77c3",
     "type": "ip-dst",
     "category": "Network activity",
@@ -488,10 +506,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796771253",
+    "timestamp": "1796796475",
     "first_seen": "2026-10-02T08:07:10+00:00",
-    "last_seen": "2026-12-08T22:32:49+00:00",
-    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-08T22:32:49Z; expires 2026-12-22T22:32:49Z",
+    "last_seen": "2026-12-09T05:47:16+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T05:47:16Z; expires 2026-12-23T05:47:16Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -560,10 +578,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1796771253",
+    "timestamp": "1796796475",
     "first_seen": "2026-09-30T04:07:09+00:00",
-    "last_seen": "2026-12-08T22:31:44+00:00",
-    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-08T22:31:44Z; expires 2026-12-22T22:31:44Z",
+    "last_seen": "2026-12-09T05:46:44+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T05:46:44Z; expires 2026-12-23T05:46:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -870,6 +888,24 @@
     "first_seen": "2026-09-30T03:07:09+00:00",
     "last_seen": "2026-12-09T01:32:19+00:00",
     "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T01:32:19Z; expires 2026-12-23T01:32:19Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "d7c2ba95-7e7b-5f47-8b1e-1aea4221ca4c",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "85.17.67.232|19501",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1796796475",
+    "first_seen": "2026-10-20T03:59:52+00:00",
+    "last_seen": "2026-12-09T05:42:14+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-09T05:42:14Z; expires 2026-12-23T05:42:14Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

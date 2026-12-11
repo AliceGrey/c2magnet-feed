@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1796998049",
-  "publish_timestamp": "1796998049",
+  "timestamp": "1797019655",
+  "publish_timestamp": "1797019655",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -82,24 +82,6 @@
     ]
    },
    {
-    "uuid": "5788868f-fba5-5539-a4e7-d2be901ee418",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "5.188.86.202",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796821664",
-    "first_seen": "2026-10-12T15:12:06+00:00",
-    "last_seen": "2026-12-09T12:31:46+00:00",
-    "comment": "WebSocket Skimmer c2; confidence 85; last verified live 2026-12-09T12:31:46Z; expires 2026-12-23T12:31:46Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "1b2867db-f879-57e6-bf42-358a97d5c78c",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -154,17 +136,35 @@
     ]
    },
    {
+    "uuid": "5788868f-fba5-5539-a4e7-d2be901ee418",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "5.188.86.202",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797019655",
+    "first_seen": "2026-10-12T15:12:06+00:00",
+    "last_seen": "2026-12-09T12:31:46+00:00",
+    "comment": "WebSocket Skimmer c2; confidence 85; last verified live 2026-12-09T12:31:46Z; expires 2026-12-23T12:31:46Z; no longer observed since 2026-12-11T20:07:35Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "4dca654a-e302-5d25-a799-0ac2350dc520",
     "type": "ip-dst|port",
     "category": "Network activity",
     "value": "5.188.86.202|443",
-    "to_ids": true,
-    "deleted": false,
+    "to_ids": false,
+    "deleted": true,
     "distribution": "5",
-    "timestamp": "1796821664",
+    "timestamp": "1797019655",
     "first_seen": "2026-10-12T15:12:06+00:00",
     "last_seen": "2026-12-09T12:31:46+00:00",
-    "comment": "WebSocket Skimmer c2; confidence 85; last verified live 2026-12-09T12:31:46Z; expires 2026-12-23T12:31:46Z",
+    "comment": "WebSocket Skimmer c2; confidence 85; last verified live 2026-12-09T12:31:46Z; expires 2026-12-23T12:31:46Z; no longer observed since 2026-12-11T20:07:35Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

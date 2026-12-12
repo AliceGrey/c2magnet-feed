@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797080857",
-  "publish_timestamp": "1797080857",
+  "timestamp": "1797095282",
+  "publish_timestamp": "1797095282",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -46,6 +46,60 @@
     ]
    },
    {
+    "uuid": "4910d66c-91a1-5b40-beaf-b90fcbaa3aa9",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "43.242.34.201",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-12-12T09:52:00+00:00",
+    "last_seen": "2026-12-12T16:16:10+00:00",
+    "comment": "DesRedTeam c2; confidence 95; last verified live 2026-12-12T16:16:10Z; expires 2026-12-26T16:16:10Z; cluster FM-C-1157",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "14ab6152-523e-5afb-a445-46e53a5a2b35",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "43.242.34.202",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-12-11T14:49:01+00:00",
+    "last_seen": "2026-12-12T16:16:10+00:00",
+    "comment": "DesRedTeam c2; confidence 95; last verified live 2026-12-12T16:16:10Z; expires 2026-12-26T16:16:10Z; cluster FM-C-1157",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "b5a7ca63-ee90-580e-8b69-2439eccc4a13",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "43.242.34.203",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-12-12T10:51:59+00:00",
+    "last_seen": "2026-12-12T16:16:10+00:00",
+    "comment": "DesRedTeam c2; confidence 95; last verified live 2026-12-12T16:16:10Z; expires 2026-12-26T16:16:10Z; cluster FM-C-1157",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "2ebe14f7-86ef-5245-b134-d61bc0105f33",
     "type": "ip-dst",
     "category": "Network activity",
@@ -78,6 +132,60 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "e730a11b-69f9-547a-b164-72a1d85e2154",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "43.242.34.201|8080",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-12-12T09:52:00+00:00",
+    "last_seen": "2026-12-12T16:16:10+00:00",
+    "comment": "DesRedTeam c2; confidence 95; last verified live 2026-12-12T16:16:10Z; expires 2026-12-26T16:16:10Z; cluster FM-C-1157",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "104da6ea-ca2e-5783-b891-0e3032b88052",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "43.242.34.202|8080",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-12-11T14:49:01+00:00",
+    "last_seen": "2026-12-12T16:16:10+00:00",
+    "comment": "DesRedTeam c2; confidence 95; last verified live 2026-12-12T16:16:10Z; expires 2026-12-26T16:16:10Z; cluster FM-C-1157",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "d6eff697-6060-523b-ac3e-9d4610189ce8",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "43.242.34.203|8080",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-12-12T10:51:59+00:00",
+    "last_seen": "2026-12-12T16:16:10+00:00",
+    "comment": "DesRedTeam c2; confidence 95; last verified live 2026-12-12T16:16:10Z; expires 2026-12-26T16:16:10Z; cluster FM-C-1157",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
      }
     ]
    },

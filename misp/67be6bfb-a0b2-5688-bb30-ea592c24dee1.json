@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797080857",
-  "publish_timestamp": "1797080857",
+  "timestamp": "1797095282",
+  "publish_timestamp": "1797095282",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -88,24 +88,6 @@
     ]
    },
    {
-    "uuid": "b3ee52a3-df83-51ba-b307-b57915db6417",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "107.189.19.237|8131",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796897251",
-    "first_seen": "2026-11-17T05:12:21+00:00",
-    "last_seen": "2026-12-10T09:42:37+00:00",
-    "comment": "Evilginx ost; confidence 95; last verified live 2026-12-10T09:42:37Z; expires 2026-12-24T09:42:37Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
     "uuid": "469517b9-a200-59cd-9f0c-978f92976aba",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -135,42 +117,6 @@
     "first_seen": "2026-11-19T23:21:33+00:00",
     "last_seen": "2026-12-12T10:40:59+00:00",
     "comment": "Evilginx ost; confidence 95; last verified live 2026-12-12T10:40:59Z; expires 2026-12-26T10:40:59Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
-    "uuid": "041bc085-333e-51ee-9b02-b6414c91de3b",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "107.189.19.237|8135",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796897251",
-    "first_seen": "2026-11-19T14:56:50+00:00",
-    "last_seen": "2026-12-10T09:42:37+00:00",
-    "comment": "Evilginx ost; confidence 95; last verified live 2026-12-10T09:42:37Z; expires 2026-12-24T09:42:37Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
-    "uuid": "d6ef2b65-f562-5430-93eb-d4e146035ba9",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "107.189.19.237|8136",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796897251",
-    "first_seen": "2026-11-19T19:01:58+00:00",
-    "last_seen": "2026-12-10T09:33:17+00:00",
-    "comment": "Evilginx ost; confidence 95; last verified live 2026-12-10T09:33:17Z; expires 2026-12-24T09:33:17Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -243,6 +189,60 @@
     "first_seen": "2026-10-29T08:30:19+00:00",
     "last_seen": "2026-11-27T05:01:12+00:00",
     "comment": "Evilginx ost; confidence 95; last verified live 2026-11-27T05:01:12Z; expires 2026-12-11T05:01:12Z; no longer observed since 2026-11-29T12:07:37Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "b3ee52a3-df83-51ba-b307-b57915db6417",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "107.189.19.237|8131",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-11-17T05:12:21+00:00",
+    "last_seen": "2026-12-10T09:42:37+00:00",
+    "comment": "Evilginx ost; confidence 95; last verified live 2026-12-10T09:42:37Z; expires 2026-12-24T09:42:37Z; no longer observed since 2026-12-12T17:08:02Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "041bc085-333e-51ee-9b02-b6414c91de3b",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "107.189.19.237|8135",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-11-19T14:56:50+00:00",
+    "last_seen": "2026-12-10T09:42:37+00:00",
+    "comment": "Evilginx ost; confidence 95; last verified live 2026-12-10T09:42:37Z; expires 2026-12-24T09:42:37Z; no longer observed since 2026-12-12T17:08:02Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "d6ef2b65-f562-5430-93eb-d4e146035ba9",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "107.189.19.237|8136",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797095282",
+    "first_seen": "2026-11-19T19:01:58+00:00",
+    "last_seen": "2026-12-10T09:33:17+00:00",
+    "comment": "Evilginx ost; confidence 95; last verified live 2026-12-10T09:33:17Z; expires 2026-12-24T09:33:17Z; no longer observed since 2026-12-12T17:08:02Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""

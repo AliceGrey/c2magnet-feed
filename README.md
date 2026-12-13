@@ -13,6 +13,8 @@ commit is one refresh in which at least one file changed. TLP:CLEAR.
 | `misp/` | a MISP feed: `manifest.json`, one event per family, `hashes.csv` |
 | `stix/bundle.json` | STIX 2.1: indicators, addresses, a malware per family, relationships |
 | `opencti/csv-feed.json` | an OpenCTI CSV feed (with its mapper) for `iocs.csv` |
+| `domains.txt` | one host name per line, grouped by family |
+| `tunnels.txt`, `tunnels.csv` | throwaway tunnel hosts, refreshed every few minutes |
 
 Confidence (0-100) is the strength of the evidence behind the indicator: the match that
 produced it, lowered to the strength of the latest live confirmation when that is weaker.
@@ -32,6 +34,23 @@ groups addresses that share operator-chosen infrastructure (a generated certific
 SSH host key, names in a certificate) at overlapping times. It is an opaque, stable label
 for grouping indicators by operator, not an attribution, and it says nothing about what
 was shared. Addresses with no such link have no cluster id.
+
+## Dead drop resolvers
+
+Some families do not carry their server's address: they read it from a public page (a
+dead drop resolver) that the operator edits. C2Magnet reads those pages too.
+
+An address a page names is an ordinary indicator, published once a live check confirms
+the port answers. A host name a page names is a `domain` indicator (`type` column;
+`domains.txt`; a MISP `domain` attribute; a STIX `domain-name` pattern). A name cannot be
+live-checked, so its `last_verified` is when a page last named it, and it lapses
+14 days after that. A name that is itself a shared platform is never listed,
+only a host under it.
+
+`tunnels.txt` and `tunnels.csv` hold throwaway tunnel hosts (quick tunnels that live for
+minutes), with when each was first and last named and whether a page names it now. They
+are useful only while fresh, so they are refreshed every few minutes, a host leaves them
+6 hours after it was last named, and they are not in the MISP or STIX feeds.
 
 ## MISP
 

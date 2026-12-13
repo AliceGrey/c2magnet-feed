@@ -422,6 +422,91 @@
         }
        }
       ]
+     },
+     {
+      "id": "domain",
+      "type": "entity",
+      "target": {
+       "entity_type": "Domain-Name",
+       "column_based": {
+        "column_reference": "L",
+        "operator": "eq",
+        "value": "Domain-Name"
+       }
+      },
+      "attributes": [
+       {
+        "key": "value",
+        "column": {
+         "column_name": "B"
+        }
+       },
+       {
+        "key": "x_opencti_score",
+        "column": {
+         "column_name": "E"
+        }
+       },
+       {
+        "key": "createdBy",
+        "based_on": {
+         "representations": [
+          "author"
+         ]
+        }
+       },
+       {
+        "key": "objectMarking",
+        "based_on": {
+         "representations": [
+          "tlp"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "based-on-domain",
+      "type": "relationship",
+      "target": {
+       "entity_type": "based-on"
+      },
+      "from": "indicator",
+      "to": "domain",
+      "attributes": [
+       {
+        "key": "from",
+        "based_on": {
+         "representations": [
+          "indicator"
+         ]
+        }
+       },
+       {
+        "key": "to",
+        "based_on": {
+         "representations": [
+          "domain"
+         ]
+        }
+       },
+       {
+        "key": "createdBy",
+        "based_on": {
+         "representations": [
+          "author"
+         ]
+        }
+       },
+       {
+        "key": "objectMarking",
+        "based_on": {
+         "representations": [
+          "tlp"
+         ]
+        }
+       }
+      ]
      }
     ]
    }

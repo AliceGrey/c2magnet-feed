@@ -1,0 +1,97 @@
+{
+ "Event": {
+  "uuid": "714b2628-3554-5e46-8290-21163ce23eca",
+  "info": "C2Magnet: GammaLoad C2 infrastructure",
+  "date": "2026-11-02",
+  "analysis": "1",
+  "threat_level_id": "2",
+  "distribution": "3",
+  "published": true,
+  "timestamp": "1797124047",
+  "publish_timestamp": "1797124047",
+  "extends_uuid": "",
+  "protected": null,
+  "Orgc": {
+   "name": "C2Magnet",
+   "uuid": "560e70be-921d-5f72-b281-7e6af1620e06"
+  },
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   },
+   {
+    "name": "type:OSINT"
+   },
+   {
+    "name": "kill-chain:Command and Control"
+   }
+  ],
+  "Attribute": [
+   {
+    "uuid": "bcc98cbb-f0f3-5646-975f-86c5f1c07731",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "agfc.harper18.workers.dev",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797124047",
+    "first_seen": "2026-11-02T06:32:43+00:00",
+    "last_seen": "2026-12-13T01:00:07+00:00",
+    "comment": "GammaLoad c2; confidence 90; last verified live 2026-12-13T01:00:07Z; expires 2026-12-27T01:00:07Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "4274acde-dae4-50cc-8e66-dfad18d980a6",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "eyesarelying.online",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797124047",
+    "first_seen": "2026-11-15T15:53:49+00:00",
+    "last_seen": "2026-12-13T00:12:14+00:00",
+    "comment": "GammaLoad c2; confidence 90; last verified live 2026-12-13T00:12:14Z; expires 2026-12-27T00:12:14Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "c5b8e84c-ff2b-521f-afab-2142895cf650",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "kiyosaki.pro",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797124047",
+    "first_seen": "2026-11-15T12:10:39+00:00",
+    "last_seen": "2026-12-13T01:08:05+00:00",
+    "comment": "GammaLoad c2; confidence 95; last verified live 2026-12-13T01:08:05Z; expires 2026-12-27T01:08:05Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "83dfbf1e-000f-5ba8-9638-993cc04a5eb7",
+    "type": "link",
+    "category": "External analysis",
+    "value": "https://malpedia.caad.fkie.fraunhofer.de/details/vbs.gammaload",
+    "to_ids": false,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1793601163",
+    "comment": "Malpedia: vbs.gammaload"
+   }
+  ]
+ }
+}

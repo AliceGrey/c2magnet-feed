@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797149253",
-  "publish_timestamp": "1797149253",
+  "timestamp": "1797152854",
+  "publish_timestamp": "1797152854",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -38,10 +38,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797127644",
+    "timestamp": "1797152854",
     "first_seen": "2026-09-07T21:42:29+00:00",
-    "last_seen": "2026-12-13T01:44:09+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T01:44:09Z; expires 2026-12-27T01:44:09Z",
+    "last_seen": "2026-12-13T08:36:01+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T08:36:01Z; expires 2026-12-27T08:36:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -164,10 +164,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797127644",
+    "timestamp": "1797152854",
     "first_seen": "2026-10-18T06:57:29+00:00",
-    "last_seen": "2026-12-13T01:44:09+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T01:44:09Z; expires 2026-12-27T01:44:09Z",
+    "last_seen": "2026-12-13T08:36:01+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T08:36:01Z; expires 2026-12-27T08:36:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -758,10 +758,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797127644",
+    "timestamp": "1797152854",
     "first_seen": "2026-09-07T21:42:29+00:00",
-    "last_seen": "2026-12-13T01:44:09+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T01:44:09Z; expires 2026-12-27T01:44:09Z",
+    "last_seen": "2026-12-13T08:36:01+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T08:36:01Z; expires 2026-12-27T08:36:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -859,24 +859,6 @@
     ]
    },
    {
-    "uuid": "70581163-4b3b-5aec-b975-8e6781cf7891",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "123.207.246.245|8887",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1796954845",
-    "first_seen": "2026-12-06T03:21:28+00:00",
-    "last_seen": "2026-12-11T02:03:49+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-11T02:03:49Z; expires 2026-12-25T02:03:49Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "bcfbb956-a102-50e4-bb1c-f2055be28b99",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -902,10 +884,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797127644",
+    "timestamp": "1797152854",
     "first_seen": "2026-10-18T06:57:29+00:00",
-    "last_seen": "2026-12-13T01:44:09+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T01:44:09Z; expires 2026-12-27T01:44:09Z",
+    "last_seen": "2026-12-13T08:36:01+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T08:36:01Z; expires 2026-12-27T08:36:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2850,6 +2832,24 @@
     "first_seen": "2026-12-05T10:36:35+00:00",
     "last_seen": "2026-12-05T16:16:41+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-12-05T16:16:41Z; expires 2026-12-19T16:16:41Z; no longer observed since 2026-12-07T23:07:29Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "70581163-4b3b-5aec-b975-8e6781cf7891",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "123.207.246.245|8887",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797152854",
+    "first_seen": "2026-12-06T03:21:28+00:00",
+    "last_seen": "2026-12-11T02:03:49+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-11T02:03:49Z; expires 2026-12-25T02:03:49Z; no longer observed since 2026-12-13T09:07:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

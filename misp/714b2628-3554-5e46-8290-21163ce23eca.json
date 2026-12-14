@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797235649",
-  "publish_timestamp": "1797235649",
+  "timestamp": "1797239245",
+  "publish_timestamp": "1797239245",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -35,10 +35,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797235649",
+    "timestamp": "1797239245",
     "first_seen": "2026-11-02T06:32:43+00:00",
-    "last_seen": "2026-12-14T08:08:06+00:00",
-    "comment": "GammaLoad c2; confidence 90; last verified live 2026-12-14T08:08:06Z; expires 2026-12-28T08:08:06Z",
+    "last_seen": "2026-12-14T08:57:04+00:00",
+    "comment": "GammaLoad c2; confidence 90; last verified live 2026-12-14T08:57:04Z; expires 2026-12-28T08:57:04Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -53,10 +53,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797235649",
+    "timestamp": "1797239245",
     "first_seen": "2026-11-15T15:53:49+00:00",
-    "last_seen": "2026-12-14T08:08:06+00:00",
-    "comment": "GammaLoad c2; confidence 90; last verified live 2026-12-14T08:08:06Z; expires 2026-12-28T08:08:06Z",
+    "last_seen": "2026-12-14T08:18:05+00:00",
+    "comment": "GammaLoad c2; confidence 90; last verified live 2026-12-14T08:18:05Z; expires 2026-12-28T08:18:05Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -71,10 +71,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797235649",
+    "timestamp": "1797239245",
     "first_seen": "2026-11-15T12:10:39+00:00",
-    "last_seen": "2026-12-14T08:08:06+00:00",
-    "comment": "GammaLoad c2; confidence 95; last verified live 2026-12-14T08:08:06Z; expires 2026-12-28T08:08:06Z",
+    "last_seen": "2026-12-14T09:08:05+00:00",
+    "comment": "GammaLoad c2; confidence 95; last verified live 2026-12-14T09:08:05Z; expires 2026-12-28T09:08:05Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -150,6 +150,24 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "eaa286c7-d02c-5bfd-acc2-3b7bf847994e",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "64.7.199.220",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797239245",
+    "first_seen": "2026-12-14T08:02:11+00:00",
+    "last_seen": "2026-12-14T08:16:09+00:00",
+    "comment": "GammaLoad c2; confidence 85; last verified live 2026-12-14T08:16:09Z; expires 2026-12-28T08:16:09Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
      }
     ]
    },
@@ -330,6 +348,42 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "da81cd85-a9ad-5e3f-aec0-1db188a7fa7c",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "64.7.199.220|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797239245",
+    "first_seen": "2026-12-14T08:02:11+00:00",
+    "last_seen": "2026-12-14T08:16:09+00:00",
+    "comment": "GammaLoad c2; confidence 85; last verified live 2026-12-14T08:16:09Z; expires 2026-12-28T08:16:09Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "a191c66f-0cd7-5136-b0be-25aeae4f5eb5",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "64.7.199.220|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797239245",
+    "first_seen": "2026-12-14T08:02:11+00:00",
+    "last_seen": "2026-12-14T08:16:09+00:00",
+    "comment": "GammaLoad c2; confidence 85; last verified live 2026-12-14T08:16:09Z; expires 2026-12-28T08:16:09Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
      }
     ]
    },

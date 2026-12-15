@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797336458",
-  "publish_timestamp": "1797336458",
+  "timestamp": "1797340180",
+  "publish_timestamp": "1797340180",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -82,24 +82,6 @@
     ]
    },
    {
-    "uuid": "54d2d293-4ee0-5e2d-b7d4-10d74503398d",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "111.68.15.221",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797142046",
-    "first_seen": "2026-11-10T06:45:45+00:00",
-    "last_seen": "2026-12-13T05:33:21+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-13T05:33:21Z; expires 2026-12-27T05:33:21Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "de880202-699a-5266-ad0f-3b60eb0f7195",
     "type": "ip-dst",
     "category": "Network activity",
@@ -107,10 +89,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797314851",
+    "timestamp": "1797340180",
     "first_seen": "2026-12-11T03:55:36+00:00",
-    "last_seen": "2026-12-15T05:42:42+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T05:42:42Z; expires 2026-12-29T05:42:42Z",
+    "last_seen": "2026-12-15T12:58:32+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T12:58:32Z; expires 2026-12-29T12:58:32Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -233,10 +215,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797314851",
+    "timestamp": "1797340180",
     "first_seen": "2026-09-30T17:07:33+00:00",
-    "last_seen": "2026-12-15T05:33:51+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T05:33:51Z; expires 2026-12-29T05:33:51Z",
+    "last_seen": "2026-12-15T12:33:50+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T12:33:50Z; expires 2026-12-29T12:33:50Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -406,24 +388,6 @@
     ]
    },
    {
-    "uuid": "bfc8b2cd-110a-5b6a-9ac9-c15bcd2dea0b",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "111.68.15.221|8888",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797142046",
-    "first_seen": "2026-11-10T06:45:45+00:00",
-    "last_seen": "2026-12-13T05:33:21+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-13T05:33:21Z; expires 2026-12-27T05:33:21Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "3c45c933-75c0-5418-b38b-b8a1cc5eafee",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -431,10 +395,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797314851",
+    "timestamp": "1797340180",
     "first_seen": "2026-12-11T03:55:36+00:00",
-    "last_seen": "2026-12-15T05:42:42+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T05:42:42Z; expires 2026-12-29T05:42:42Z",
+    "last_seen": "2026-12-15T12:58:32+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T12:58:32Z; expires 2026-12-29T12:58:32Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -557,10 +521,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797314851",
+    "timestamp": "1797340180",
     "first_seen": "2026-09-30T17:07:33+00:00",
-    "last_seen": "2026-12-15T05:33:51+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T05:33:51Z; expires 2026-12-29T05:33:51Z",
+    "last_seen": "2026-12-15T12:33:50+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T12:33:50Z; expires 2026-12-29T12:33:50Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -723,6 +687,24 @@
     "first_seen": "2026-11-13T10:14:25+00:00",
     "last_seen": "2026-12-02T03:48:54+00:00",
     "comment": "Supershell c2; confidence 85; last verified live 2026-12-02T03:48:54Z; expires 2026-12-16T03:48:54Z; no longer observed since 2026-12-04T11:07:32Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "54d2d293-4ee0-5e2d-b7d4-10d74503398d",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "111.68.15.221",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797340180",
+    "first_seen": "2026-11-10T06:45:45+00:00",
+    "last_seen": "2026-12-13T05:33:21+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-13T05:33:21Z; expires 2026-12-27T05:33:21Z; no longer observed since 2026-12-15T13:09:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1065,6 +1047,24 @@
     "first_seen": "2026-11-13T10:14:25+00:00",
     "last_seen": "2026-12-02T03:48:54+00:00",
     "comment": "Supershell c2; confidence 85; last verified live 2026-12-02T03:48:54Z; expires 2026-12-16T03:48:54Z; no longer observed since 2026-12-04T11:07:32Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "bfc8b2cd-110a-5b6a-9ac9-c15bcd2dea0b",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "111.68.15.221|8888",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797340180",
+    "first_seen": "2026-11-10T06:45:45+00:00",
+    "last_seen": "2026-12-13T05:33:21+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-13T05:33:21Z; expires 2026-12-27T05:33:21Z; no longer observed since 2026-12-15T13:09:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

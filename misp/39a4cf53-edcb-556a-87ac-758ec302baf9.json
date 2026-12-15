@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797296856",
-  "publish_timestamp": "1797296856",
+  "timestamp": "1797300450",
+  "publish_timestamp": "1797300450",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -27,6 +27,24 @@
    }
   ],
   "Attribute": [
+   {
+    "uuid": "67bba345-f9fc-5360-a25c-076208aefc43",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "1.117.77.166",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797300450",
+    "first_seen": "2026-09-30T16:07:13+00:00",
+    "last_seen": "2026-12-15T01:49:15+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T01:49:15Z; expires 2026-12-29T01:49:15Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
    {
     "uuid": "3ead7381-b835-54e3-a199-380a3c8cbba6",
     "type": "ip-dst",
@@ -305,10 +323,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797275247",
+    "timestamp": "1797300450",
     "first_seen": "2026-11-26T17:56:33+00:00",
-    "last_seen": "2026-12-14T18:43:10+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-14T18:43:10Z; expires 2026-12-28T18:43:10Z",
+    "last_seen": "2026-12-15T01:42:49+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T01:42:49Z; expires 2026-12-29T01:42:49Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -323,10 +341,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797275247",
+    "timestamp": "1797300450",
     "first_seen": "2026-09-30T16:07:13+00:00",
-    "last_seen": "2026-12-14T18:33:17+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-14T18:33:17Z; expires 2026-12-28T18:33:17Z",
+    "last_seen": "2026-12-15T01:32:24+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T01:32:24Z; expires 2026-12-29T01:32:24Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "0f2d9fa8-9ce0-5ffd-9376-45cf1f7247d4",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "1.117.77.166|8888",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797300450",
+    "first_seen": "2026-09-30T16:07:13+00:00",
+    "last_seen": "2026-12-15T01:49:15+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T01:49:15Z; expires 2026-12-29T01:49:15Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -611,10 +647,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797275247",
+    "timestamp": "1797300450",
     "first_seen": "2026-11-26T17:56:33+00:00",
-    "last_seen": "2026-12-14T18:43:10+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-14T18:43:10Z; expires 2026-12-28T18:43:10Z",
+    "last_seen": "2026-12-15T01:42:49+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T01:42:49Z; expires 2026-12-29T01:42:49Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -629,10 +665,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797275247",
+    "timestamp": "1797300450",
     "first_seen": "2026-09-30T16:07:13+00:00",
-    "last_seen": "2026-12-14T18:33:17+00:00",
-    "comment": "Supershell c2; confidence 85; last verified live 2026-12-14T18:33:17Z; expires 2026-12-28T18:33:17Z",
+    "last_seen": "2026-12-15T01:32:24+00:00",
+    "comment": "Supershell c2; confidence 85; last verified live 2026-12-15T01:32:24Z; expires 2026-12-29T01:32:24Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

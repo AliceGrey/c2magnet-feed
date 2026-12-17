@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797523650",
-  "publish_timestamp": "1797523650",
+  "timestamp": "1797527597",
+  "publish_timestamp": "1797527597",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -27,6 +27,24 @@
    }
   ],
   "Attribute": [
+   {
+    "uuid": "4de2c368-f8cc-55dc-a2eb-3baa57d6a61b",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "139.224.3.228",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797527597",
+    "first_seen": "2026-12-17T00:26:00+00:00",
+    "last_seen": "2026-12-17T16:16:12+00:00",
+    "comment": "Oktos ost; confidence 80; last verified live 2026-12-17T16:16:12Z; expires 2026-12-31T16:16:12Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
    {
     "uuid": "45a054d4-5927-5b0f-8a83-09e2b8bf2353",
     "type": "ip-dst",
@@ -75,6 +93,24 @@
     "first_seen": "2026-09-29T14:48:18+00:00",
     "last_seen": "2026-12-17T11:48:49+00:00",
     "comment": "Oktos ost; confidence 80; last verified live 2026-12-17T11:48:49Z; expires 2026-12-31T11:48:49Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "17c7659b-8d6c-5215-b83e-34be16c6f88b",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "139.224.3.228|9888",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797527597",
+    "first_seen": "2026-12-17T00:26:00+00:00",
+    "last_seen": "2026-12-17T16:16:12+00:00",
+    "comment": "Oktos ost; confidence 80; last verified live 2026-12-17T16:16:12Z; expires 2026-12-31T16:16:12Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

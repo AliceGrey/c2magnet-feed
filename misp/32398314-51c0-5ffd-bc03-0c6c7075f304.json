@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797588450",
-  "publish_timestamp": "1797588450",
+  "timestamp": "1797592050",
+  "publish_timestamp": "1797592050",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -762,24 +762,6 @@
     "first_seen": "2026-12-12T06:15:32+00:00",
     "last_seen": "2026-12-18T05:51:18+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-12-18T05:51:18Z; expires 2027-01-01T05:51:18Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "e12a53d0-f92f-5a24-aea0-964b00c8a9ec",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "216.245.184.220|3307",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797394056",
-    "first_seen": "2026-12-04T22:47:29+00:00",
-    "last_seen": "2026-12-16T03:50:24+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-16T03:50:24Z; expires 2026-12-30T03:50:24Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3372,6 +3354,24 @@
     "first_seen": "2026-11-08T03:17:04+00:00",
     "last_seen": "2026-11-21T08:19:25+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-11-21T08:19:25Z; expires 2026-12-05T08:19:25Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "e12a53d0-f92f-5a24-aea0-964b00c8a9ec",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "216.245.184.220|3307",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797592050",
+    "first_seen": "2026-12-04T22:47:29+00:00",
+    "last_seen": "2026-12-16T03:50:24+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-16T03:50:24Z; expires 2026-12-30T03:50:24Z; no longer observed since 2026-12-18T11:07:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

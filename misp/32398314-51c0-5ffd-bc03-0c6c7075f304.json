@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797631648",
-  "publish_timestamp": "1797631648",
+  "timestamp": "1797635252",
+  "publish_timestamp": "1797635252",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -132,24 +132,6 @@
     "first_seen": "2026-12-05T15:01:14+00:00",
     "last_seen": "2026-12-18T18:37:57+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-12-18T18:37:57Z; expires 2027-01-01T18:37:57Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "bf52a8f0-dc4c-54cd-a220-1bd794e539c2",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "146.103.38.198",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797437246",
-    "first_seen": "2026-12-04T03:11:22+00:00",
-    "last_seen": "2026-12-16T15:25:25+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-16T15:25:25Z; expires 2026-12-30T15:25:25Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -564,24 +546,6 @@
     "first_seen": "2026-12-05T15:01:14+00:00",
     "last_seen": "2026-12-18T18:37:57+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-12-18T18:37:57Z; expires 2027-01-01T18:37:57Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "d941c6bd-377c-5289-9708-02b19a7e7f5d",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "146.103.38.198|1024",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797437246",
-    "first_seen": "2026-12-04T03:11:22+00:00",
-    "last_seen": "2026-12-16T15:25:25+00:00",
-    "comment": "DcRat c2; confidence 85; last verified live 2026-12-16T15:25:25Z; expires 2026-12-30T15:25:25Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1122,6 +1086,24 @@
     "first_seen": "2026-10-18T06:57:29+00:00",
     "last_seen": "2026-12-13T08:36:01+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T08:36:01Z; expires 2026-12-27T08:36:01Z; no longer observed since 2026-12-15T16:07:31Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "bf52a8f0-dc4c-54cd-a220-1bd794e539c2",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "146.103.38.198",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797635252",
+    "first_seen": "2026-12-04T03:11:22+00:00",
+    "last_seen": "2026-12-16T15:25:25+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-16T15:25:25Z; expires 2026-12-30T15:25:25Z; no longer observed since 2026-12-18T23:07:32Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2544,6 +2526,24 @@
     "first_seen": "2026-10-18T06:57:29+00:00",
     "last_seen": "2026-12-13T08:36:01+00:00",
     "comment": "DcRat c2; confidence 85; last verified live 2026-12-13T08:36:01Z; expires 2026-12-27T08:36:01Z; no longer observed since 2026-12-15T16:07:31Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "d941c6bd-377c-5289-9708-02b19a7e7f5d",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "146.103.38.198|1024",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797635252",
+    "first_seen": "2026-12-04T03:11:22+00:00",
+    "last_seen": "2026-12-16T15:25:25+00:00",
+    "comment": "DcRat c2; confidence 85; last verified live 2026-12-16T15:25:25Z; expires 2026-12-30T15:25:25Z; no longer observed since 2026-12-18T23:07:32Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

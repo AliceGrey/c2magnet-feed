@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797692851",
-  "publish_timestamp": "1797692851",
+  "timestamp": "1797696472",
+  "publish_timestamp": "1797696472",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -77,10 +77,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797671252",
+    "timestamp": "1797696472",
     "first_seen": "2026-10-03T05:10:04+00:00",
-    "last_seen": "2026-12-19T08:34:54+00:00",
-    "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T08:34:54Z; expires 2027-01-02T08:34:54Z; cluster FM-C-0449",
+    "last_seen": "2026-12-19T15:35:00+00:00",
+    "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T15:35:00Z; expires 2027-01-02T15:35:00Z; cluster FM-C-0449",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -99,6 +99,24 @@
     "first_seen": "2026-12-10T21:33:44+00:00",
     "last_seen": "2026-12-19T14:53:26+00:00",
     "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T14:53:26Z; expires 2027-01-02T14:53:26Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "6755e9ec-2145-537a-9740-6a3293409be0",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "54.178.137.56",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797696472",
+    "first_seen": "2026-12-17T21:46:36+00:00",
+    "last_seen": "2026-12-19T15:16:10+00:00",
+    "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T15:16:10Z; expires 2027-01-02T15:16:10Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -149,10 +167,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797671252",
+    "timestamp": "1797696472",
     "first_seen": "2026-10-03T05:10:04+00:00",
-    "last_seen": "2026-12-19T08:34:54+00:00",
-    "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T08:34:54Z; expires 2027-01-02T08:34:54Z; cluster FM-C-0449",
+    "last_seen": "2026-12-19T15:35:00+00:00",
+    "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T15:35:00Z; expires 2027-01-02T15:35:00Z; cluster FM-C-0449",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -171,6 +189,24 @@
     "first_seen": "2026-12-10T21:33:44+00:00",
     "last_seen": "2026-12-19T14:53:26+00:00",
     "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T14:53:26Z; expires 2027-01-02T14:53:26Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "3224f7cc-e1c2-52f9-a206-ae03dcd1a73a",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "54.178.137.56|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797696472",
+    "first_seen": "2026-12-17T21:46:36+00:00",
+    "last_seen": "2026-12-19T15:16:10+00:00",
+    "comment": "BruteRatel c2; confidence 80; last verified live 2026-12-19T15:16:10Z; expires 2027-01-02T15:16:10Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

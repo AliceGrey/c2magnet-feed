@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797516447",
-  "publish_timestamp": "1797516447",
+  "timestamp": "1797714454",
+  "publish_timestamp": "1797714454",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -35,31 +35,13 @@
     "type": "ip-dst",
     "category": "Network activity",
     "value": "164.37.224.183",
-    "to_ids": true,
-    "deleted": false,
+    "to_ids": false,
+    "deleted": true,
     "distribution": "5",
-    "timestamp": "1797516447",
+    "timestamp": "1797714454",
     "first_seen": "2026-11-19T18:05:24+00:00",
     "last_seen": "2026-12-17T13:41:35+00:00",
-    "comment": "SparkRAT c2; confidence 85; last verified live 2026-12-17T13:41:35Z; expires 2026-12-31T13:41:35Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "8fc03cee-d0b5-5a0a-a7fe-180c92d0a16d",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "164.37.224.183|8000",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797516447",
-    "first_seen": "2026-11-19T18:05:24+00:00",
-    "last_seen": "2026-12-17T13:41:35+00:00",
-    "comment": "SparkRAT c2; confidence 85; last verified live 2026-12-17T13:41:35Z; expires 2026-12-31T13:41:35Z",
+    "comment": "SparkRAT c2; confidence 85; last verified live 2026-12-17T13:41:35Z; expires 2026-12-31T13:41:35Z; no longer observed since 2026-12-19T21:07:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -96,6 +78,24 @@
     "first_seen": "2026-09-30T19:07:20+00:00",
     "last_seen": "2026-11-20T14:23:58+00:00",
     "comment": "SparkRAT c2; confidence 85; last verified live 2026-11-19T15:02:24Z; expires 2026-12-04T14:23:58Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "8fc03cee-d0b5-5a0a-a7fe-180c92d0a16d",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "164.37.224.183|8000",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797714454",
+    "first_seen": "2026-11-19T18:05:24+00:00",
+    "last_seen": "2026-12-17T13:41:35+00:00",
+    "comment": "SparkRAT c2; confidence 85; last verified live 2026-12-17T13:41:35Z; expires 2026-12-31T13:41:35Z; no longer observed since 2026-12-19T21:07:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

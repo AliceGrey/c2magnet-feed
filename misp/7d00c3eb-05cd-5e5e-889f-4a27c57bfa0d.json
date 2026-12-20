@@ -2,7 +2,7 @@
  "Event": {
   "uuid": "7d00c3eb-05cd-5e5e-889f-4a27c57bfa0d",
   "info": "C2Magnet: NimPlant C2 infrastructure",
-  "date": "2026-10-08",
+  "date": "2026-11-07",
   "analysis": "1",
   "threat_level_id": "2",
   "distribution": "3",
@@ -28,24 +28,6 @@
   ],
   "Attribute": [
    {
-    "uuid": "b98933f7-1652-5314-8f6c-e7b66681100b",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "131.123.43.22",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795158461",
-    "first_seen": "2026-10-08T01:07:14+00:00",
-    "last_seen": "2026-11-06T06:32:57+00:00",
-    "comment": "NimPlant c2; confidence 95; last verified live 2026-11-06T06:32:57Z; expires 2026-11-20T06:32:57Z; no longer observed since 2026-11-20T07:07:41Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
     "uuid": "7886f5e6-2789-5e58-8f35-85482ea04f0c",
     "type": "ip-dst",
     "category": "Network activity",
@@ -57,24 +39,6 @@
     "first_seen": "2026-11-07T19:07:08+00:00",
     "last_seen": "2026-12-02T11:37:41+00:00",
     "comment": "NimPlant c2; confidence 95; last verified live 2026-11-25T16:46:46Z; expires 2026-12-16T11:37:41Z; no longer observed since 2026-11-27T19:07:45Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
-    "uuid": "f462c469-cde1-5f31-b148-0d265784a6fb",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "131.123.43.22|8443",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795158461",
-    "first_seen": "2026-10-08T01:07:14+00:00",
-    "last_seen": "2026-11-06T06:32:57+00:00",
-    "comment": "NimPlant c2; confidence 95; last verified live 2026-11-06T06:32:57Z; expires 2026-11-20T06:32:57Z; no longer observed since 2026-11-20T07:07:41Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""

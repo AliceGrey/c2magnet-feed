@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1797901671",
-  "publish_timestamp": "1797901671",
+  "timestamp": "1797905244",
+  "publish_timestamp": "1797905244",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -142,6 +142,24 @@
     ]
    },
    {
+    "uuid": "2f724536-c87e-59c9-af4d-578c8d7d9d2d",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "101.35.129.174",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:18:39+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "ff4b373e-fd0a-5087-8769-f475a797e782",
     "type": "ip-dst",
     "category": "Network activity",
@@ -221,28 +239,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:39+00:00",
-    "last_seen": "2026-12-21T18:39:02+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-21T18:39:02Z; expires 2027-01-04T18:39:02Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "b5072bc7-1430-598e-bb0a-f4fbf39ce368",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "104.129.54.237",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797296856",
-    "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-14T14:15:58+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-11-03T10:42:08Z; expires 2026-12-28T14:15:58Z",
+    "last_seen": "2026-12-22T01:37:30+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:37:30Z; expires 2027-01-05T01:37:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -275,10 +275,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-03T04:42:37+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -315,6 +315,24 @@
     "first_seen": "2026-10-03T05:09:32+00:00",
     "last_seen": "2026-12-22T00:40:39+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T00:40:39Z; expires 2027-01-05T00:40:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "9d9f46dc-9f67-54b2-b113-6a9dd36b73df",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "107.170.76.91",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T16:58:05+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -365,10 +383,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-12T08:54:19+00:00",
-    "last_seen": "2026-12-21T18:32:18+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:32:18Z; expires 2027-01-04T18:32:18Z",
+    "last_seen": "2026-12-22T01:31:45+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:31:45Z; expires 2027-01-05T01:31:45Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -401,10 +419,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-30T17:53:07+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -437,10 +455,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -581,10 +599,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T05:41:09+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -689,10 +707,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-06T21:41:01+00:00",
-    "last_seen": "2026-12-21T18:40:08+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:08Z; expires 2027-01-04T18:40:08Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -815,10 +833,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T18:43:14+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:43:14Z; expires 2027-01-04T18:43:14Z",
+    "last_seen": "2026-12-22T01:39:34+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:39:34Z; expires 2027-01-05T01:39:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -833,10 +851,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-17T22:49:51+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -862,6 +880,42 @@
     ]
    },
    {
+    "uuid": "d9f61449-7d7e-5008-aa06-f242c1f349a8",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "146.190.98.251",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T18:01:09+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "8b814905-757a-5821-b6fd-927984383e5e",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "147.45.116.45",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T01:54:49+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "c6627ea9-9532-576a-bb40-3112bb78e87d",
     "type": "ip-dst",
     "category": "Network activity",
@@ -873,6 +927,24 @@
     "first_seen": "2026-12-09T05:03:55+00:00",
     "last_seen": "2026-12-21T23:13:41+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T23:13:41Z; expires 2027-01-04T23:13:41Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "6fba1d84-2028-5a33-adbf-f9373e8f8883",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "151.241.154.2",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T09:22:05+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z; cluster FM-C-1259",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1042,6 +1114,42 @@
     ]
    },
    {
+    "uuid": "4b321358-ea66-5ad5-ae85-ea2f45226dbe",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "154.94.228.73",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-16T06:17:55+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "c1f4b74d-2d4a-5291-9fd5-47356a82ca5c",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "156.238.235.115",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T02:54:33+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z; cluster FM-C-0548",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "8cae5323-8e83-5795-b9ff-2d182a4c1dd0",
     "type": "ip-dst",
     "category": "Network activity",
@@ -1121,10 +1229,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-30T23:52:41+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1211,10 +1319,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T22:18:32+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T22:18:32Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "6ce302f0-fa02-57cd-94fb-2a1ede96f87f",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "169.58.71.243",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T03:21:49+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1251,6 +1377,24 @@
     "first_seen": "2026-12-07T23:49:27+00:00",
     "last_seen": "2026-12-21T01:52:50+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T01:52:50Z; expires 2027-01-04T01:52:50Z; cluster FM-C-1260",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "1987a513-0e55-503e-ba80-c1df208f19d0",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "177.4.41.189",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T04:36:14+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z; cluster FM-C-0196",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1301,10 +1445,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1355,10 +1499,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:39+00:00",
-    "last_seen": "2026-12-21T23:07:12+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-21T18:39:02Z; expires 2027-01-04T23:07:12Z",
+    "last_seen": "2026-12-22T01:37:30+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:37:30Z; expires 2027-01-05T01:37:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1373,10 +1517,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797898045",
+    "timestamp": "1797905244",
     "first_seen": "2026-09-17T08:38:57+00:00",
-    "last_seen": "2026-12-21T23:43:12+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T23:43:12Z; expires 2027-01-04T23:43:12Z; cluster FM-C-1193",
+    "last_seen": "2026-12-22T01:31:14+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:31:14Z; expires 2027-01-05T01:31:14Z; cluster FM-C-1193",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1481,10 +1625,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-07T05:43:29+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1582,6 +1726,42 @@
     ]
    },
    {
+    "uuid": "83d6c8ab-a56a-5565-b2e3-1eb2bcc599b9",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "3.67.103.205",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-20T10:38:16+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "e7ee0faa-b49e-598d-822e-0f30c8afa91f",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "3.70.177.85",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:18:38+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "c988f456-ec8f-5cb8-b5b9-ddc785a9213b",
     "type": "ip-dst",
     "category": "Network activity",
@@ -1625,10 +1805,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-13T08:59:21+00:00",
-    "last_seen": "2026-12-21T18:52:23+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:52:23Z; expires 2027-01-04T18:52:23Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1643,10 +1823,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-14T05:09:31+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1679,10 +1859,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-08T00:47:27+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1798,6 +1978,24 @@
     ]
    },
    {
+    "uuid": "e5d69e22-0948-55aa-bf17-fcb3c271c24c",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "43.142.104.184",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-20T20:39:27+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "1e4eff18-b778-5b2f-a683-a856de266f13",
     "type": "ip-dst",
     "category": "Network activity",
@@ -1834,6 +2032,24 @@
     ]
    },
    {
+    "uuid": "94723c75-f8a0-5a76-bcb3-0ae173ae35e8",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "43.157.235.23",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T02:27:42+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "4b0585f7-5176-5721-ba95-f7cbb4e23bcb",
     "type": "ip-dst",
     "category": "Network activity",
@@ -1845,6 +2061,24 @@
     "first_seen": "2026-10-03T05:09:32+00:00",
     "last_seen": "2026-12-21T23:54:56+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T23:54:56Z; expires 2027-01-04T23:54:56Z; cluster FM-C-0128",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "9ea888ca-fd63-567a-b250-0f7627a78fff",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "44.233.13.201",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:18:28+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1924,6 +2158,24 @@
     ]
    },
    {
+    "uuid": "5128e8af-5cf0-5299-8638-cb6922f253d9",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "45.84.1.63",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T22:44:26+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "d4a20efb-9385-57c3-8dd2-e7cc3824f345",
     "type": "ip-dst",
     "category": "Network activity",
@@ -1931,10 +2183,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:31:46+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:31:46Z; expires 2027-01-04T18:31:46Z",
+    "last_seen": "2026-12-22T01:31:14+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:31:14Z; expires 2027-01-05T01:31:14Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -1971,6 +2223,24 @@
     "first_seen": "2026-10-03T05:09:32+00:00",
     "last_seen": "2026-12-22T00:31:48+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T00:31:48Z; expires 2027-01-05T00:31:48Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "7a54da6c-c435-5dad-89d5-4080a383c804",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "47.108.227.122",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T08:37:16+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2039,10 +2309,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-25T19:44:05+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2093,10 +2363,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-04T20:55:58+00:00",
-    "last_seen": "2026-12-21T18:43:14+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:43:14Z; expires 2027-01-04T18:43:14Z",
+    "last_seen": "2026-12-22T01:40:36+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:40:36Z; expires 2027-01-05T01:40:36Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2165,10 +2435,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T22:07:29+00:00",
-    "last_seen": "2026-12-21T23:01:13+00:00",
-    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T23:01:13Z; cluster FM-C-0553",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z; cluster FM-C-0553",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2327,10 +2597,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-12T23:54:44+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z; cluster FM-C-0553",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z; cluster FM-C-0553",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2381,10 +2651,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T22:17:54+00:00",
-    "last_seen": "2026-12-22T00:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T00:40:39Z; expires 2027-01-05T00:40:39Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "81f0fe11-c391-5aaf-84ba-33988527af00",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "78.153.139.184",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T18:52:17+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2435,10 +2723,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T18:12:12+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2507,10 +2795,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-09T18:07:25+00:00",
-    "last_seen": "2026-12-21T18:52:23+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:52:23Z; expires 2027-01-04T18:52:23Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2525,10 +2813,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2597,10 +2885,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T23:22:09+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T23:02:20Z; expires 2027-01-04T23:22:09Z; cluster FM-C-0548",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z; cluster FM-C-0548",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2788,6 +3076,24 @@
     ]
    },
    {
+    "uuid": "aab730be-1dfa-5069-9741-fd3f65d784ca",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "101.35.129.174|8446",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:18:39+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "eea5b121-3942-52d6-ad7c-4442ab8c8102",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -2885,28 +3191,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:39+00:00",
-    "last_seen": "2026-12-21T18:39:02+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-21T18:39:02Z; expires 2027-01-04T18:39:02Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "8adc849b-9501-58e9-9f74-b68180881cd6",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "104.129.54.237|30666",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797296856",
-    "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-14T14:15:58+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-11-03T10:42:08Z; expires 2026-12-28T14:15:58Z",
+    "last_seen": "2026-12-22T01:37:30+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:37:30Z; expires 2027-01-05T01:37:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2939,10 +3227,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-03T04:42:37+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -2979,6 +3267,24 @@
     "first_seen": "2026-10-03T05:09:32+00:00",
     "last_seen": "2026-12-22T00:40:39+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T00:40:39Z; expires 2027-01-05T00:40:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "99c3fd7b-9d9a-5b81-9c6c-55ee13a904d9",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "107.170.76.91|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T16:58:05+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3029,10 +3335,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-12T08:54:19+00:00",
-    "last_seen": "2026-12-21T18:32:18+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:32:18Z; expires 2027-01-04T18:32:18Z",
+    "last_seen": "2026-12-22T01:31:45+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:31:45Z; expires 2027-01-05T01:31:45Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3083,10 +3389,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-30T17:53:07+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3137,10 +3443,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3281,10 +3587,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T05:41:09+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3515,10 +3821,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-03T08:32:51+00:00",
-    "last_seen": "2026-12-21T18:40:08+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:08Z; expires 2027-01-04T18:40:08Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3659,10 +3965,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T18:43:14+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:43:14Z; expires 2027-01-04T18:43:14Z",
+    "last_seen": "2026-12-22T01:39:34+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:39:34Z; expires 2027-01-05T01:39:34Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3677,10 +3983,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-17T22:49:51+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3706,6 +4012,42 @@
     ]
    },
    {
+    "uuid": "68340672-f652-5594-858b-7f1fac60af2d",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "146.190.98.251|8443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T18:01:09+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "5b60c61d-80bb-52d3-ba03-abcb314fd3c3",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "147.45.116.45|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T01:54:49+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "d7cc5bb8-c635-5284-b1ed-79ec8881dcaf",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -3717,6 +4059,24 @@
     "first_seen": "2026-12-09T05:03:55+00:00",
     "last_seen": "2026-12-21T23:13:41+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T23:13:41Z; expires 2027-01-04T23:13:41Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "cd09e2a3-b172-5dd5-b819-f37a0c1b7391",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "151.241.154.2|993",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T09:22:05+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z; cluster FM-C-1259",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -3958,6 +4318,60 @@
     ]
    },
    {
+    "uuid": "5503be23-6d73-58d7-b483-aa772f914879",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "154.94.228.73|5418",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T17:20:58+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "1bc8e8c7-71dd-5147-aca9-55c0cee86bbd",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "154.94.228.73|8781",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:17:58+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "39090b75-4396-5569-bc74-b6d126225bd6",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "156.238.235.115|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T02:54:33+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z; cluster FM-C-0548",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "b12c26d0-1b10-577c-88f1-aa29c77f630f",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -4037,10 +4451,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-30T23:52:41+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4145,10 +4559,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T22:18:32+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T22:18:32Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "e1726de9-1983-573a-87a5-31f4a56e5a09",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "169.58.71.243|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T03:21:49+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4185,6 +4617,24 @@
     "first_seen": "2026-12-07T23:49:27+00:00",
     "last_seen": "2026-12-21T01:52:50+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T01:52:50Z; expires 2027-01-04T01:52:50Z; cluster FM-C-1260",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "3edb7680-9bce-5321-a3ae-cc527be0f71d",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "177.4.41.189|63378",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T04:36:14+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z; cluster FM-C-0196",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4235,10 +4685,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4289,10 +4739,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:39+00:00",
-    "last_seen": "2026-12-21T23:07:12+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-21T18:39:02Z; expires 2027-01-04T23:07:12Z",
+    "last_seen": "2026-12-22T01:37:30+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:37:30Z; expires 2027-01-05T01:37:30Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -4307,10 +4757,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:31:46+00:00",
-    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-21T18:31:46Z; expires 2027-01-04T18:31:46Z; cluster FM-C-1193",
+    "last_seen": "2026-12-22T01:31:14+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-12-22T01:31:14Z; expires 2027-01-05T01:31:14Z; cluster FM-C-1193",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -4433,10 +4883,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-07T05:43:29+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -4534,6 +4984,42 @@
     ]
    },
    {
+    "uuid": "f26ad789-d1cb-5e6b-b44d-3288f1b99b94",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "3.67.103.205|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-20T10:38:16+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "e3a7fe5b-0c33-57c6-8590-9b4af76e47ce",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "3.70.177.85|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:18:38+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "c4f16c53-ebdc-5d5d-b144-ca69fd79d922",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -4570,6 +5056,24 @@
     ]
    },
    {
+    "uuid": "5b4a187c-cc8d-5fd7-ae68-6dee8d115c38",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "37.72.168.213|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:19:04+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "89c66f85-371e-5f49-8f11-a815933ddf4e",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -4577,10 +5081,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-13T08:59:21+00:00",
-    "last_seen": "2026-12-21T18:52:23+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:52:23Z; expires 2027-01-04T18:52:23Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4595,10 +5099,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-14T05:09:31+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4649,10 +5153,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-08T00:47:27+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -4768,6 +5272,24 @@
     ]
    },
    {
+    "uuid": "802307bb-f5f2-53e4-ba2a-195f023af699",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "43.142.104.184|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-20T20:39:27+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "2da9d1d2-8ac1-5429-8c2b-44fb0154b95e",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -4822,6 +5344,24 @@
     ]
    },
    {
+    "uuid": "79b33604-f96f-5641-965c-8958e02783f2",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "43.157.235.23|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T02:27:42+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 80; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "1f38cf26-3aed-5db7-b1c7-e2017505bfaf",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -4854,6 +5394,24 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "f47abc39-21a5-53ef-9761-95db47f18872",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "44.233.13.201|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T14:18:28+00:00",
+    "last_seen": "2026-12-22T01:16:08+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:16:08Z; expires 2027-01-05T01:16:08Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
      }
     ]
    },
@@ -4948,6 +5506,24 @@
     ]
    },
    {
+    "uuid": "3110a306-4f45-562c-82d1-270e5178e992",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "45.84.1.63|60788",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T22:44:26+00:00",
+    "last_seen": "2026-12-22T01:18:11+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:18:11Z; expires 2027-01-05T01:18:11Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
     "uuid": "18754c18-19bb-5529-92a3-0773a0bccafe",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -4955,10 +5531,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:31:46+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:31:46Z; expires 2027-01-04T18:31:46Z",
+    "last_seen": "2026-12-22T01:31:14+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:31:14Z; expires 2027-01-05T01:31:14Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5013,6 +5589,24 @@
     "first_seen": "2026-10-03T05:09:32+00:00",
     "last_seen": "2026-12-22T00:31:48+00:00",
     "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T00:31:48Z; expires 2027-01-05T00:31:48Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "33c6ed08-85d6-5a97-b6c6-ea6ce3da4346",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "47.108.227.122|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T08:37:16+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5099,10 +5693,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-25T19:44:05+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5153,10 +5747,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-04T20:55:58+00:00",
-    "last_seen": "2026-12-21T18:43:14+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:43:14Z; expires 2027-01-04T18:43:14Z",
+    "last_seen": "2026-12-22T01:40:36+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:40:36Z; expires 2027-01-05T01:40:36Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5243,10 +5837,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T22:07:29+00:00",
-    "last_seen": "2026-12-21T23:01:13+00:00",
-    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T23:01:13Z; cluster FM-C-0553",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z; cluster FM-C-0553",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -5405,10 +5999,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-12T23:54:44+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z; cluster FM-C-0553",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z; cluster FM-C-0553",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -5477,10 +6071,28 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-14T17:28:25+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "20b932bd-217c-5bb3-be90-58f9d37d0379",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "78.153.139.184|50050",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-12-21T18:52:17+00:00",
+    "last_seen": "2026-12-22T01:17:40+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:17:40Z; expires 2027-01-05T01:17:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5531,10 +6143,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-11-29T18:12:12+00:00",
-    "last_seen": "2026-12-21T18:53:54+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:53:54Z; expires 2027-01-04T18:53:54Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5603,10 +6215,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-12-09T18:07:25+00:00",
-    "last_seen": "2026-12-21T18:52:23+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:52:23Z; expires 2027-01-04T18:52:23Z",
+    "last_seen": "2026-12-22T01:54:20+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:54:20Z; expires 2027-01-05T01:54:20Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5621,10 +6233,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797880059",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:36+00:00",
-    "last_seen": "2026-12-21T18:40:39+00:00",
-    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T18:40:39Z",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 95; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -5693,10 +6305,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797901671",
+    "timestamp": "1797905244",
     "first_seen": "2026-10-03T05:09:32+00:00",
-    "last_seen": "2026-12-21T23:22:09+00:00",
-    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-21T18:40:39Z; expires 2027-01-04T23:22:09Z; cluster FM-C-0548",
+    "last_seen": "2026-12-22T01:38:01+00:00",
+    "comment": "CobaltStrike c2; confidence 90; last verified live 2026-12-22T01:38:01Z; expires 2027-01-05T01:38:01Z; cluster FM-C-0548",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -5898,6 +6510,24 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "b5072bc7-1430-598e-bb0a-f4fbf39ce368",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "104.129.54.237",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-10-03T05:09:32+00:00",
+    "last_seen": "2026-12-14T14:15:58+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-11-03T10:42:08Z; expires 2026-12-28T14:15:58Z; no longer observed since 2026-12-22T02:07:24Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
      }
     ]
    },
@@ -9066,6 +9696,24 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "8adc849b-9501-58e9-9f74-b68180881cd6",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "104.129.54.237|30666",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1797905244",
+    "first_seen": "2026-10-03T05:09:32+00:00",
+    "last_seen": "2026-12-14T14:15:58+00:00",
+    "comment": "CobaltStrike c2; confidence 85; last verified live 2026-11-03T10:42:08Z; expires 2026-12-28T14:15:58Z; no longer observed since 2026-12-22T02:07:24Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
      }
     ]
    },

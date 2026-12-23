@@ -2,7 +2,7 @@
  "Event": {
   "uuid": "b6918bea-aeb3-5821-ab5d-10d00144f919",
   "info": "C2Magnet: SparkRAT C2 infrastructure",
-  "date": "2026-09-30",
+  "date": "2026-10-30",
   "analysis": "1",
   "threat_level_id": "2",
   "distribution": "3",
@@ -67,24 +67,6 @@
     ]
    },
    {
-    "uuid": "18eb30c5-8fb1-5d63-b17b-19d859f2cc8c",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "188.194.228.54",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795464459",
-    "first_seen": "2026-09-30T19:07:20+00:00",
-    "last_seen": "2026-11-20T14:23:58+00:00",
-    "comment": "SparkRAT c2; confidence 85; last verified live 2026-11-19T15:02:24Z; expires 2026-12-04T14:23:58Z; no longer observed since 2026-11-23T20:07:39Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "8fc03cee-d0b5-5a0a-a7fe-180c92d0a16d",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -114,24 +96,6 @@
     "first_seen": "2026-10-30T04:13:20+00:00",
     "last_seen": "2026-11-24T23:46:47+00:00",
     "comment": "SparkRAT c2; confidence 85; last verified live 2026-11-24T23:46:47Z; expires 2026-12-08T23:46:47Z; no longer observed since 2026-11-27T07:07:37Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "5beb6dce-abc9-578e-a26d-65c2c4e0acbd",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "188.194.228.54|8000",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795464459",
-    "first_seen": "2026-09-30T19:07:20+00:00",
-    "last_seen": "2026-11-20T14:23:58+00:00",
-    "comment": "SparkRAT c2; confidence 85; last verified live 2026-11-19T15:02:24Z; expires 2026-12-04T14:23:58Z; no longer observed since 2026-11-23T20:07:39Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

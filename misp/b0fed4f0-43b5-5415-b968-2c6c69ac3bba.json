@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798013245",
-  "publish_timestamp": "1798013245",
+  "timestamp": "1798016847",
+  "publish_timestamp": "1798016847",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -63,24 +63,6 @@
     "first_seen": "2026-12-12T07:42:42+00:00",
     "last_seen": "2026-12-23T03:42:19+00:00",
     "comment": "Havoc c2; confidence 85; last verified live 2026-12-23T03:42:19Z; expires 2027-01-06T03:42:19Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "ae3f50a0-d6be-5456-8dee-e75bf70e00cf",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "103.72.56.236",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797818843",
-    "first_seen": "2026-10-02T07:07:11+00:00",
-    "last_seen": "2026-12-21T01:47:11+00:00",
-    "comment": "Havoc c2; confidence 85; last verified live 2026-12-21T01:47:11Z; expires 2027-01-04T01:47:11Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -437,10 +419,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797991656",
+    "timestamp": "1798016847",
     "first_seen": "2026-10-13T16:28:17+00:00",
-    "last_seen": "2026-12-23T01:31:19+00:00",
-    "comment": "Havoc c2; confidence 85; last verified live 2026-12-23T01:31:19Z; expires 2027-01-06T01:31:19Z",
+    "last_seen": "2026-12-23T08:31:14+00:00",
+    "comment": "Havoc c2; confidence 85; last verified live 2026-12-23T08:31:14Z; expires 2027-01-06T08:31:14Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -970,24 +952,6 @@
     ]
    },
    {
-    "uuid": "d061efee-60b3-5049-b819-4ceca6d5bb09",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "103.72.56.236|8443",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797818843",
-    "first_seen": "2026-10-02T07:07:11+00:00",
-    "last_seen": "2026-12-21T01:47:11+00:00",
-    "comment": "Havoc c2; confidence 85; last verified live 2026-12-21T01:47:11Z; expires 2027-01-04T01:47:11Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "1fb9cff7-ec3b-56aa-a550-c762e5f219bd",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -1463,10 +1427,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1797991656",
+    "timestamp": "1798016847",
     "first_seen": "2026-10-13T16:28:17+00:00",
-    "last_seen": "2026-12-23T01:31:19+00:00",
-    "comment": "Havoc c2; confidence 85; last verified live 2026-12-23T01:31:19Z; expires 2027-01-06T01:31:19Z",
+    "last_seen": "2026-12-23T08:31:14+00:00",
+    "comment": "Havoc c2; confidence 85; last verified live 2026-12-23T08:31:14Z; expires 2027-01-06T08:31:14Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2133,6 +2097,24 @@
     "first_seen": "2026-11-02T00:38:26+00:00",
     "last_seen": "2026-11-20T02:58:45+00:00",
     "comment": "Havoc c2; confidence 85; last verified live 2026-11-20T02:58:45Z; expires 2026-12-04T02:58:45Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "ae3f50a0-d6be-5456-8dee-e75bf70e00cf",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "103.72.56.236",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798016847",
+    "first_seen": "2026-10-02T07:07:11+00:00",
+    "last_seen": "2026-12-21T01:47:11+00:00",
+    "comment": "Havoc c2; confidence 90; last verified live 2026-12-21T01:47:11Z; expires 2027-01-04T01:47:11Z; no longer observed since 2026-12-23T09:07:27Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -3501,6 +3483,24 @@
     "first_seen": "2026-11-02T00:38:26+00:00",
     "last_seen": "2026-11-20T02:58:45+00:00",
     "comment": "Havoc c2; confidence 85; last verified live 2026-11-20T02:58:45Z; expires 2026-12-04T02:58:45Z; no longer observed since 2026-11-23T20:07:39Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "d061efee-60b3-5049-b819-4ceca6d5bb09",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "103.72.56.236|8443",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798016847",
+    "first_seen": "2026-10-02T07:07:11+00:00",
+    "last_seen": "2026-12-21T01:47:11+00:00",
+    "comment": "Havoc c2; confidence 85; last verified live 2026-12-21T01:47:11Z; expires 2027-01-04T01:47:11Z; no longer observed since 2026-12-23T09:07:27Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

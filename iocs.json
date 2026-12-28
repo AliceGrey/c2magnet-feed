@@ -1,8 +1,8 @@
 {
   "feed": "c2magnet",
   "version": 1,
-  "generated_at": "2026-12-28T22:07:36Z",
-  "count": 11698,
+  "generated_at": "2026-12-28T23:07:35Z",
+  "count": 11692,
   "indicators": [
     {
       "type": "ip",
@@ -658,7 +658,7 @@
       "port": null,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[ipv4-addr:value = '103.1.225.123']",
-      "cluster_id": "FM-C-1291"
+      "cluster_id": null
     },
     {
       "type": "ip",
@@ -9106,22 +9106,6 @@
       "port": null,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[ipv4-addr:value = '141.98.11.127']",
-      "cluster_id": null
-    },
-    {
-      "type": "ip",
-      "value": "141.98.11.27",
-      "family": "ARTEX",
-      "kind": "ost",
-      "confidence": 80,
-      "first_seen": "2026-11-23T16:19:54Z",
-      "last_seen": "2026-12-26T15:21:26Z",
-      "last_verified": "2026-12-26T15:21:26Z",
-      "expires_at": "2027-01-09T15:21:26Z",
-      "ip": "141.98.11.27",
-      "port": null,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[ipv4-addr:value = '141.98.11.27']",
       "cluster_id": null
     },
     {
@@ -34322,7 +34306,7 @@
       "port": 443,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '103.1.225.123' AND network-traffic:dst_port = 443]",
-      "cluster_id": "FM-C-1291"
+      "cluster_id": null
     },
     {
       "type": "ip_port",
@@ -34338,7 +34322,7 @@
       "port": 80,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '103.1.225.123' AND network-traffic:dst_port = 80]",
-      "cluster_id": "FM-C-1291"
+      "cluster_id": null
     },
     {
       "type": "ip_port",
@@ -43394,22 +43378,6 @@
       "port": 8787,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '141.98.11.127' AND network-traffic:dst_port = 8787]",
-      "cluster_id": null
-    },
-    {
-      "type": "ip_port",
-      "value": "141.98.11.27:8787",
-      "family": "ARTEX",
-      "kind": "ost",
-      "confidence": 80,
-      "first_seen": "2026-11-23T16:19:54Z",
-      "last_seen": "2026-12-26T15:21:26Z",
-      "last_verified": "2026-12-26T15:21:26Z",
-      "expires_at": "2027-01-09T15:21:26Z",
-      "ip": "141.98.11.27",
-      "port": 8787,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '141.98.11.27' AND network-traffic:dst_port = 8787]",
       "cluster_id": null
     },
     {
@@ -70182,22 +70150,6 @@
     },
     {
       "type": "ip",
-      "value": "123.207.255.201",
-      "family": "AdaptixC2",
-      "kind": "c2",
-      "confidence": 90,
-      "first_seen": "2026-10-05T03:07:07Z",
-      "last_seen": "2026-12-26T15:28:13Z",
-      "last_verified": "2026-12-26T15:28:13Z",
-      "expires_at": "2027-01-09T15:28:13Z",
-      "ip": "123.207.255.201",
-      "port": null,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[ipv4-addr:value = '123.207.255.201']",
-      "cluster_id": null
-    },
-    {
-      "type": "ip",
       "value": "124.220.11.206",
       "family": "AdaptixC2",
       "kind": "c2",
@@ -73874,22 +73826,6 @@
       "port": 4430,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '121.40.142.138' AND network-traffic:dst_port = 4430]",
-      "cluster_id": null
-    },
-    {
-      "type": "ip_port",
-      "value": "123.207.255.201:9821",
-      "family": "AdaptixC2",
-      "kind": "c2",
-      "confidence": 90,
-      "first_seen": "2026-10-05T03:07:07Z",
-      "last_seen": "2026-12-26T15:28:13Z",
-      "last_verified": "2026-12-26T15:28:13Z",
-      "expires_at": "2027-01-09T15:28:13Z",
-      "ip": "123.207.255.201",
-      "port": 9821,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '123.207.255.201' AND network-traffic:dst_port = 9821]",
       "cluster_id": null
     },
     {
@@ -117979,9 +117915,9 @@
       "kind": "c2",
       "confidence": 90,
       "first_seen": "2026-11-15T15:53:49Z",
-      "last_seen": "2026-12-28T22:08:06Z",
-      "last_verified": "2026-12-28T22:08:06Z",
-      "expires_at": "2027-01-11T22:08:06Z",
+      "last_seen": "2026-12-28T22:59:07Z",
+      "last_verified": "2026-12-28T22:59:07Z",
+      "expires_at": "2027-01-11T22:59:07Z",
       "ip": null,
       "port": null,
       "observable_type": "Domain-Name",
@@ -118011,9 +117947,9 @@
       "kind": "c2",
       "confidence": 95,
       "first_seen": "2026-12-18T15:02:09Z",
-      "last_seen": "2026-12-28T22:08:06Z",
-      "last_verified": "2026-12-28T22:08:06Z",
-      "expires_at": "2027-01-11T22:08:06Z",
+      "last_seen": "2026-12-28T23:08:06Z",
+      "last_verified": "2026-12-28T23:08:06Z",
+      "expires_at": "2027-01-11T23:08:06Z",
       "ip": null,
       "port": null,
       "observable_type": "Domain-Name",
@@ -118966,22 +118902,6 @@
     },
     {
       "type": "ip",
-      "value": "75.101.247.60",
-      "family": "Havoc",
-      "kind": "c2",
-      "confidence": 90,
-      "first_seen": "2026-12-26T05:10:00Z",
-      "last_seen": "2026-12-26T16:16:43Z",
-      "last_verified": "2026-12-26T16:16:43Z",
-      "expires_at": "2027-01-09T16:16:43Z",
-      "ip": "75.101.247.60",
-      "port": null,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[ipv4-addr:value = '75.101.247.60']",
-      "cluster_id": null
-    },
-    {
-      "type": "ip",
       "value": "79.72.19.140",
       "family": "Havoc",
       "kind": "c2",
@@ -119907,22 +119827,6 @@
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '68.183.248.32' AND network-traffic:dst_port = 4443]",
       "cluster_id": "FM-C-0256"
-    },
-    {
-      "type": "ip_port",
-      "value": "75.101.247.60:8443",
-      "family": "Havoc",
-      "kind": "c2",
-      "confidence": 90,
-      "first_seen": "2026-12-26T05:10:00Z",
-      "last_seen": "2026-12-26T16:16:43Z",
-      "last_verified": "2026-12-26T16:16:43Z",
-      "expires_at": "2027-01-09T16:16:43Z",
-      "ip": "75.101.247.60",
-      "port": 8443,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '75.101.247.60' AND network-traffic:dst_port = 8443]",
-      "cluster_id": null
     },
     {
       "type": "ip_port",

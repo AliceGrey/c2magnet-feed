@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798466861",
-  "publish_timestamp": "1798466861",
+  "timestamp": "1798470456",
+  "publish_timestamp": "1798470456",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -113,10 +113,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798441661",
+    "timestamp": "1798470456",
     "first_seen": "2026-09-30T05:07:07+00:00",
-    "last_seen": "2026-12-28T06:31:22+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T06:31:22Z; expires 2027-01-11T06:31:22Z",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -189,6 +189,24 @@
     "first_seen": "2026-10-01T06:07:06+00:00",
     "last_seen": "2026-12-28T11:31:49+00:00",
     "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T11:31:49Z; expires 2027-01-11T11:31:49Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "99424797-0d6b-5fd0-8d38-4bf5e084061e",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "151.240.151.79",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:21:36+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -491,10 +509,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798466861",
+    "timestamp": "1798470456",
     "first_seen": "2026-10-18T09:10:35+00:00",
-    "last_seen": "2026-12-28T07:41:41+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T07:31:48Z; expires 2027-01-11T07:41:41Z",
+    "last_seen": "2026-12-28T14:31:48+00:00",
+    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T14:31:48Z; expires 2027-01-11T14:31:48Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -549,6 +567,24 @@
     "first_seen": "2026-12-05T15:04:37+00:00",
     "last_seen": "2026-12-28T09:46:45+00:00",
     "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T09:46:45Z; expires 2027-01-11T09:46:45Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "3b215c0d-5294-5a27-9888-15251c0e213d",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "91.92.43.191",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:31:36+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -736,6 +772,60 @@
     ]
    },
    {
+    "uuid": "b33f119f-d9cc-5b4c-9e55-5fe451542379",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "96.62.224.38",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:47:58+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "5278b9c3-3125-59d3-b93c-efa2614b7f21",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "96.62.224.41",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T23:05:07+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "8b457542-a3c7-5490-b815-70b54cbbce00",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "96.62.224.68",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:18:36+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "aac43904-ccf3-5a4c-a248-b722a15f729b",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -815,10 +905,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798441661",
+    "timestamp": "1798470456",
     "first_seen": "2026-09-30T05:07:07+00:00",
-    "last_seen": "2026-12-28T06:31:22+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T06:31:22Z; expires 2027-01-11T06:31:22Z",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -891,6 +981,24 @@
     "first_seen": "2026-10-01T06:07:06+00:00",
     "last_seen": "2026-12-28T11:31:49+00:00",
     "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T11:31:49Z; expires 2027-01-11T11:31:49Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "cf3d96bc-6fae-508d-b220-352d3ac7b3aa",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "151.240.151.79|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:21:36+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1193,10 +1301,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798466861",
+    "timestamp": "1798470456",
     "first_seen": "2026-10-18T09:10:35+00:00",
-    "last_seen": "2026-12-28T07:41:41+00:00",
-    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T07:31:48Z; expires 2027-01-11T07:41:41Z",
+    "last_seen": "2026-12-28T14:31:48+00:00",
+    "comment": "DinDoor c2; confidence 85; last verified live 2026-12-28T14:31:48Z; expires 2027-01-11T14:31:48Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1251,6 +1359,24 @@
     "first_seen": "2026-12-05T15:04:37+00:00",
     "last_seen": "2026-12-28T09:46:45+00:00",
     "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T09:46:45Z; expires 2027-01-11T09:46:45Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "752bfa85-538d-5960-996f-a14407a54944",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "91.92.43.191|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:31:36+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1431,6 +1557,60 @@
     "first_seen": "2026-12-05T04:56:29+00:00",
     "last_seen": "2026-12-28T09:46:45+00:00",
     "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T09:46:45Z; expires 2027-01-11T09:46:45Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "34d6c7d7-8d0b-572f-863d-c978561b732f",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "96.62.224.38|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:47:58+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "d4eba901-9c0f-571c-8fe5-85dc20e9d961",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "96.62.224.41|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T23:05:07+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "9db48bcf-f6d4-56ed-85be-6d39073fdf2e",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "96.62.224.68|80",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798470456",
+    "first_seen": "2026-12-27T22:18:36+00:00",
+    "last_seen": "2026-12-28T14:16:44+00:00",
+    "comment": "DinDoor c2; confidence 90; last verified live 2026-12-28T14:16:44Z; expires 2027-01-11T14:16:44Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

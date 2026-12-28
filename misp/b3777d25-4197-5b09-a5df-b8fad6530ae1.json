@@ -2,7 +2,7 @@
  "Event": {
   "uuid": "b3777d25-4197-5b09-a5df-b8fad6530ae1",
   "info": "C2Magnet: VenomRAT C2 infrastructure",
-  "date": "2026-09-22",
+  "date": "2026-09-30",
   "analysis": "1",
   "threat_level_id": "2",
   "distribution": "3",
@@ -409,24 +409,6 @@
     ]
    },
    {
-    "uuid": "26ab2046-05ec-532a-9e20-2e583a42f71e",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "193.161.193.99",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795842455",
-    "first_seen": "2026-09-22T15:29:02+00:00",
-    "last_seen": "2026-11-25T22:03:15+00:00",
-    "comment": "VenomRAT c2; confidence 90; last verified live 2026-11-25T22:03:15Z; expires 2026-12-09T22:03:15Z; no longer observed since 2026-11-28T05:07:35Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "6f9557e5-9491-525b-bb1e-5c44bab9ba79",
     "type": "ip-dst",
     "category": "Network activity",
@@ -697,24 +679,6 @@
     ]
    },
    {
-    "uuid": "81e96649-daf9-5115-a21b-becc7ebc8119",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "193.161.193.99|56037",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1795842455",
-    "first_seen": "2026-10-09T05:38:19+00:00",
-    "last_seen": "2026-11-25T22:03:15+00:00",
-    "comment": "VenomRAT c2; confidence 85; last verified live 2026-11-25T22:03:15Z; expires 2026-12-09T22:03:15Z; no longer observed since 2026-11-28T05:07:35Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "6e5ae2bd-e896-597a-a3a7-a11599a95bf2",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -812,7 +776,7 @@
     "to_ids": false,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1790090942",
+    "timestamp": "1790784442",
     "comment": "Malpedia: win.venom"
    }
   ]

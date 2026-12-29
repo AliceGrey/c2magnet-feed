@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798567654",
-  "publish_timestamp": "1798567654",
+  "timestamp": "1798578455",
+  "publish_timestamp": "1798578455",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -78,24 +78,6 @@
     "first_seen": "2026-11-19T07:13:36+00:00",
     "last_seen": "2026-12-28T15:33:25+00:00",
     "comment": "PureLogs c2; confidence 90; last verified live 2026-12-28T15:33:25Z; expires 2027-01-11T15:33:25Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "eaf10051-cc91-5c7e-88ad-e1c60c2fc768",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "153.56.231.66",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798380456",
-    "first_seen": "2026-12-22T05:12:40+00:00",
-    "last_seen": "2026-12-27T13:42:43+00:00",
-    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-27T13:42:43Z; expires 2027-01-10T13:42:43Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -474,24 +456,6 @@
     "first_seen": "2026-11-19T07:13:36+00:00",
     "last_seen": "2026-12-28T15:33:25+00:00",
     "comment": "PureLogs c2; confidence 90; last verified live 2026-12-28T15:33:25Z; expires 2027-01-11T15:33:25Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "4f9529e0-7928-5082-94e7-866ca3d94ad4",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "153.56.231.66|8443",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798380456",
-    "first_seen": "2026-12-22T05:12:40+00:00",
-    "last_seen": "2026-12-27T13:42:43+00:00",
-    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-27T13:42:43Z; expires 2027-01-10T13:42:43Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -996,6 +960,24 @@
     "first_seen": "2026-12-21T04:00:49+00:00",
     "last_seen": "2026-12-26T14:24:29+00:00",
     "comment": "PureLogs c2; confidence 90; last verified live 2026-12-26T14:24:29Z; expires 2027-01-09T14:24:29Z; no longer observed since 2026-12-28T22:07:36Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "eaf10051-cc91-5c7e-88ad-e1c60c2fc768",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "153.56.231.66",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798578455",
+    "first_seen": "2026-12-22T05:12:40+00:00",
+    "last_seen": "2026-12-27T13:42:43+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-27T13:42:43Z; expires 2027-01-10T13:42:43Z; no longer observed since 2026-12-29T21:07:35Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -1788,6 +1770,24 @@
     "first_seen": "2026-12-21T04:00:49+00:00",
     "last_seen": "2026-12-26T14:24:29+00:00",
     "comment": "PureLogs c2; confidence 90; last verified live 2026-12-26T14:24:29Z; expires 2027-01-09T14:24:29Z; no longer observed since 2026-12-28T22:07:36Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "4f9529e0-7928-5082-94e7-866ca3d94ad4",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "153.56.231.66|8443",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798578455",
+    "first_seen": "2026-12-22T05:12:40+00:00",
+    "last_seen": "2026-12-27T13:42:43+00:00",
+    "comment": "PureLogs c2; confidence 90; last verified live 2026-12-27T13:42:43Z; expires 2027-01-10T13:42:43Z; no longer observed since 2026-12-29T21:07:35Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

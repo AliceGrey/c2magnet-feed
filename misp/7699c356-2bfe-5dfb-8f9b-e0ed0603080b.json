@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798492059",
-  "publish_timestamp": "1798492059",
+  "timestamp": "1798531659",
+  "publish_timestamp": "1798531659",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -741,24 +741,6 @@
     "first_seen": "2026-10-01T07:47:24+00:00",
     "last_seen": "2026-12-28T14:51:19+00:00",
     "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-28T14:51:19Z; expires 2027-01-11T14:51:19Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "caed5a71-bf69-542a-af6d-e1f03952c874",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "196.251.121.104",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798333660",
-    "first_seen": "2026-12-13T13:16:05+00:00",
-    "last_seen": "2026-12-27T00:51:52+00:00",
-    "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-27T00:51:52Z; expires 2027-01-10T00:51:52Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -2404,24 +2386,6 @@
     ]
    },
    {
-    "uuid": "59f660a6-5f3d-59ee-8bf1-220399da25b6",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "196.251.121.104|11601",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798333660",
-    "first_seen": "2026-12-13T13:16:05+00:00",
-    "last_seen": "2026-12-27T00:51:52+00:00",
-    "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-27T00:51:52Z; expires 2027-01-10T00:51:52Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "e343a5e8-a3a8-58e8-a380-720c692ce2ae",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -3603,6 +3567,24 @@
     "first_seen": "2026-11-19T04:57:52+00:00",
     "last_seen": "2026-12-16T23:39:04+00:00",
     "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-16T23:39:04Z; expires 2026-12-30T23:39:04Z; no longer observed since 2026-12-19T07:07:26Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "caed5a71-bf69-542a-af6d-e1f03952c874",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "196.251.121.104",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798531659",
+    "first_seen": "2026-12-13T13:16:05+00:00",
+    "last_seen": "2026-12-27T00:51:52+00:00",
+    "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-27T00:51:52Z; expires 2027-01-10T00:51:52Z; no longer observed since 2026-12-29T08:07:39Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -5313,6 +5295,24 @@
     "first_seen": "2026-11-19T04:57:52+00:00",
     "last_seen": "2026-12-16T23:39:04+00:00",
     "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-16T23:39:04Z; expires 2026-12-30T23:39:04Z; no longer observed since 2026-12-19T07:07:26Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "59f660a6-5f3d-59ee-8bf1-220399da25b6",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "196.251.121.104|11601",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798531659",
+    "first_seen": "2026-12-13T13:16:05+00:00",
+    "last_seen": "2026-12-27T00:51:52+00:00",
+    "comment": "Ligolo-ng ost; confidence 85; last verified live 2026-12-27T00:51:52Z; expires 2027-01-10T00:51:52Z; no longer observed since 2026-12-29T08:07:39Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

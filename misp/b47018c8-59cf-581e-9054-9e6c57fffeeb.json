@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798621658",
-  "publish_timestamp": "1798621658",
+  "timestamp": "1798628857",
+  "publish_timestamp": "1798628857",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -2752,24 +2752,6 @@
     ]
    },
    {
-    "uuid": "181a1ff4-ac9e-5c72-91bd-8c1345e03d2c",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "212.224.107.183",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798430858",
-    "first_seen": "2026-09-28T10:34:20+00:00",
-    "last_seen": "2026-12-28T03:31:50+00:00",
-    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-1264",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "c82d9388-f8b1-5fef-81c0-37a727ed2a50",
     "type": "ip-dst",
     "category": "Network activity",
@@ -3141,24 +3123,6 @@
     "first_seen": "2026-12-08T00:09:12+00:00",
     "last_seen": "2026-12-28T20:46:45+00:00",
     "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T20:46:45Z; expires 2027-01-11T20:46:45Z; cluster FM-C-0428",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "e3ced0c7-38b9-519f-95dd-962cd66062df",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "45.139.104.180",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798430858",
-    "first_seen": "2026-10-02T20:07:07+00:00",
-    "last_seen": "2026-12-28T03:31:50+00:00",
-    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-0428",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -10762,24 +10726,6 @@
     ]
    },
    {
-    "uuid": "47c4645b-9ef7-5da0-b42a-567adfe85065",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "212.224.107.183|443",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798430858",
-    "first_seen": "2026-09-28T10:34:20+00:00",
-    "last_seen": "2026-12-28T03:31:50+00:00",
-    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-1264",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "d4f0feee-bb17-56a6-9b90-6736f36b659e",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -11655,24 +11601,6 @@
     "first_seen": "2026-12-08T09:18:36+00:00",
     "last_seen": "2026-12-28T20:46:45+00:00",
     "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T20:46:45Z; expires 2027-01-11T20:46:45Z; cluster FM-C-0428",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "2867206b-6d86-5fa3-a744-1a09fefdfadd",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "45.139.104.180|443",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798430858",
-    "first_seen": "2026-10-02T20:07:07+00:00",
-    "last_seen": "2026-12-28T03:31:50+00:00",
-    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-0428",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -16792,6 +16720,24 @@
     ]
    },
    {
+    "uuid": "181a1ff4-ac9e-5c72-91bd-8c1345e03d2c",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "212.224.107.183",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798628857",
+    "first_seen": "2026-09-28T10:34:20+00:00",
+    "last_seen": "2026-12-28T03:31:50+00:00",
+    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-1264; no longer observed since 2026-12-30T11:07:37Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "ba890f56-43d2-5204-aa4d-a279221faf9a",
     "type": "ip-dst",
     "category": "Network activity",
@@ -17847,6 +17793,24 @@
     "first_seen": "2026-12-04T16:00:50+00:00",
     "last_seen": "2026-12-19T10:33:55+00:00",
     "comment": "PureRAT c2; confidence 85; last verified live 2026-12-19T10:33:55Z; expires 2027-01-02T10:33:55Z; no longer observed since 2026-12-21T18:07:38Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "e3ced0c7-38b9-519f-95dd-962cd66062df",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "45.139.104.180",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798628857",
+    "first_seen": "2026-10-02T20:07:07+00:00",
+    "last_seen": "2026-12-28T03:31:50+00:00",
+    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-0428; no longer observed since 2026-12-30T11:07:37Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -27142,6 +27106,24 @@
     ]
    },
    {
+    "uuid": "47c4645b-9ef7-5da0-b42a-567adfe85065",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "212.224.107.183|443",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798628857",
+    "first_seen": "2026-09-28T10:34:20+00:00",
+    "last_seen": "2026-12-28T03:31:50+00:00",
+    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-1264; no longer observed since 2026-12-30T11:07:37Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "be88cb11-e2c6-51c2-a0f0-4a6f9782de85",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -29835,6 +29817,24 @@
     "first_seen": "2026-12-08T00:09:12+00:00",
     "last_seen": "2026-12-22T00:41:57+00:00",
     "comment": "PureRAT c2; confidence 85; last verified live 2026-12-08T05:16:42Z; expires 2027-01-05T00:41:57Z; cluster FM-C-0428; no longer observed since 2026-12-10T12:07:32Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "2867206b-6d86-5fa3-a744-1a09fefdfadd",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "45.139.104.180|443",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798628857",
+    "first_seen": "2026-10-02T20:07:07+00:00",
+    "last_seen": "2026-12-28T03:31:50+00:00",
+    "comment": "PureRAT c2; confidence 90; last verified live 2026-12-28T03:31:50Z; expires 2027-01-11T03:31:50Z; cluster FM-C-0428; no longer observed since 2026-12-30T11:07:37Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

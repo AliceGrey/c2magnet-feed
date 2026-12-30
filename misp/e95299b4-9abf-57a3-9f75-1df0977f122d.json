@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798646857",
-  "publish_timestamp": "1798646857",
+  "timestamp": "1798650455",
+  "publish_timestamp": "1798650455",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -1947,24 +1947,6 @@
     "first_seen": "2026-09-28T20:25:13+00:00",
     "last_seen": "2026-12-30T03:10:07+00:00",
     "comment": "Reverse_SSH ost; confidence 85; last verified live 2026-12-28T15:32:22Z; expires 2027-01-13T03:10:07Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "24e405ca-6a99-547f-bc83-8b43989db01a",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "45.221.118.69",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798607270",
-    "first_seen": "2026-09-29T02:34:48+00:00",
-    "last_seen": "2026-12-29T11:49:05+00:00",
-    "comment": "Reverse_SSH ost; confidence 85; last verified live 2026-12-28T09:46:47Z; expires 2027-01-12T11:49:05Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -8416,24 +8398,6 @@
     ]
    },
    {
-    "uuid": "0fc6e306-4fed-5081-b19d-dd5d3184c543",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "45.221.118.69|3232",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798607270",
-    "first_seen": "2026-09-29T02:34:48+00:00",
-    "last_seen": "2026-12-29T11:49:05+00:00",
-    "comment": "Reverse_SSH ost; confidence 85; last verified live 2026-12-28T09:46:47Z; expires 2027-01-12T11:49:05Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "63b74f35-3b2c-59ab-969a-ed6fde98ee2f",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -9532,6 +9496,24 @@
     ]
    },
    {
+    "uuid": "24e405ca-6a99-547f-bc83-8b43989db01a",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "45.221.118.69",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798650455",
+    "first_seen": "2026-09-29T02:34:48+00:00",
+    "last_seen": "2026-12-29T11:49:05+00:00",
+    "comment": "Reverse_SSH ost; confidence 85; last verified live 2026-12-28T09:46:47Z; expires 2027-01-12T11:49:05Z; no longer observed since 2026-12-30T17:07:35Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "e8fcc306-751a-58b0-9d02-973bd218cd2f",
     "type": "ip-dst",
     "category": "Network activity",
@@ -10173,6 +10155,24 @@
     "first_seen": "2026-11-12T01:52:18+00:00",
     "last_seen": "2026-12-11T06:32:18+00:00",
     "comment": "Reverse_SSH ost; confidence 85; last verified live 2026-12-11T06:32:18Z; expires 2026-12-25T06:32:18Z; no longer observed since 2026-12-13T14:07:26Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "0fc6e306-4fed-5081-b19d-dd5d3184c543",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "45.221.118.69|3232",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798650455",
+    "first_seen": "2026-09-29T02:34:48+00:00",
+    "last_seen": "2026-12-29T11:49:05+00:00",
+    "comment": "Reverse_SSH ost; confidence 85; last verified live 2026-12-28T09:46:47Z; expires 2027-01-12T11:49:05Z; no longer observed since 2026-12-30T17:07:35Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

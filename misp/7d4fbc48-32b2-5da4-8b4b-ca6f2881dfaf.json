@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798643259",
-  "publish_timestamp": "1798643259",
+  "timestamp": "1798646857",
+  "publish_timestamp": "1798646857",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -19248,24 +19248,6 @@
     "first_seen": "2026-10-01T07:46:47+00:00",
     "last_seen": "2026-12-29T05:44:25+00:00",
     "comment": "VShell c2; confidence 85; last verified live 2026-12-28T14:25:31Z; expires 2027-01-12T05:44:25Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "64b48e34-850e-5fda-9481-edafc4a54a1b",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "156.238.224.156|5522",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798448855",
-    "first_seen": "2026-10-01T07:46:50+00:00",
-    "last_seen": "2026-12-28T08:32:24+00:00",
-    "comment": "VShell c2; confidence 85; last verified live 2026-12-28T08:32:24Z; expires 2027-01-11T08:32:24Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -47760,6 +47742,24 @@
     "first_seen": "2026-10-27T12:13:02+00:00",
     "last_seen": "2026-12-01T06:56:07+00:00",
     "comment": "VShell c2; confidence 85; last verified live 2026-12-01T06:56:07Z; expires 2026-12-15T06:56:07Z; no longer observed since 2026-12-03T14:07:26Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "64b48e34-850e-5fda-9481-edafc4a54a1b",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "156.238.224.156|5522",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798646857",
+    "first_seen": "2026-10-01T07:46:50+00:00",
+    "last_seen": "2026-12-28T08:32:24+00:00",
+    "comment": "VShell c2; confidence 85; last verified live 2026-12-28T08:32:24Z; expires 2027-01-11T08:32:24Z; no longer observed since 2026-12-30T16:07:37Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

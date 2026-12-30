@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798607270",
-  "publish_timestamp": "1798607270",
+  "timestamp": "1798610860",
+  "publish_timestamp": "1798610860",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -40989,24 +40989,6 @@
     "first_seen": "2026-12-17T14:21:22+00:00",
     "last_seen": "2026-12-27T23:54:40+00:00",
     "comment": "ARTEX ost; confidence 80; last verified live 2026-12-27T23:54:40Z; expires 2027-01-10T23:54:40Z; cluster FM-C-1211",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "6fc0c152-fd65-50c4-9cd4-647f0c490b2a",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "118.107.10.134|8787",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798412857",
-    "first_seen": "2026-12-17T07:10:39+00:00",
-    "last_seen": "2026-12-27T22:46:47+00:00",
-    "comment": "ARTEX ost; confidence 80; last verified live 2026-12-27T22:46:47Z; expires 2027-01-10T22:46:47Z; cluster FM-C-1211",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -134643,6 +134625,24 @@
     "first_seen": "2026-12-17T10:39:54+00:00",
     "last_seen": "2026-12-25T06:32:55+00:00",
     "comment": "ARTEX ost; confidence 80; last verified live 2026-12-25T06:32:55Z; expires 2027-01-08T06:32:55Z; no longer observed since 2026-12-27T14:07:36Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "6fc0c152-fd65-50c4-9cd4-647f0c490b2a",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "118.107.10.134|8787",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798610860",
+    "first_seen": "2026-12-17T07:10:39+00:00",
+    "last_seen": "2026-12-27T22:46:47+00:00",
+    "comment": "ARTEX ost; confidence 80; last verified live 2026-12-27T22:46:47Z; expires 2027-01-10T22:46:47Z; cluster FM-C-1211; no longer observed since 2026-12-30T06:07:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

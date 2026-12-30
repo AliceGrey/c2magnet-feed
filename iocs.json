@@ -1,8 +1,8 @@
 {
   "feed": "c2magnet",
   "version": 1,
-  "generated_at": "2026-12-30T02:07:38Z",
-  "count": 11324,
+  "generated_at": "2026-12-30T03:07:39Z",
+  "count": 11317,
   "indicators": [
     {
       "type": "ip",
@@ -112987,9 +112987,9 @@
       "kind": "c2",
       "confidence": 90,
       "first_seen": "2026-11-15T15:53:49Z",
-      "last_seen": "2026-12-30T02:08:07Z",
-      "last_verified": "2026-12-30T02:08:07Z",
-      "expires_at": "2027-01-13T02:08:07Z",
+      "last_seen": "2026-12-30T02:36:07Z",
+      "last_verified": "2026-12-30T02:36:07Z",
+      "expires_at": "2027-01-13T02:36:07Z",
       "ip": null,
       "port": null,
       "observable_type": "Domain-Name",
@@ -113019,9 +113019,9 @@
       "kind": "c2",
       "confidence": 95,
       "first_seen": "2026-12-18T15:02:09Z",
-      "last_seen": "2026-12-30T02:08:07Z",
-      "last_verified": "2026-12-30T02:08:07Z",
-      "expires_at": "2027-01-13T02:08:07Z",
+      "last_seen": "2026-12-30T03:08:07Z",
+      "last_verified": "2026-12-30T03:08:07Z",
+      "expires_at": "2027-01-13T03:08:07Z",
       "ip": null,
       "port": null,
       "observable_type": "Domain-Name",
@@ -113075,22 +113075,6 @@
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[ipv4-addr:value = '199.217.98.216']",
       "cluster_id": null
-    },
-    {
-      "type": "ip",
-      "value": "207.148.1.194",
-      "family": "GammaLoad",
-      "kind": "c2",
-      "confidence": 95,
-      "first_seen": "2026-12-26T00:58:29Z",
-      "last_seen": "2026-12-28T18:32:23Z",
-      "last_verified": "2026-12-28T18:32:23Z",
-      "expires_at": "2027-01-11T18:32:23Z",
-      "ip": "207.148.1.194",
-      "port": null,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[ipv4-addr:value = '207.148.1.194']",
-      "cluster_id": "FM-C-1189"
     },
     {
       "type": "ip",
@@ -113203,22 +113187,6 @@
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '199.217.98.216' AND network-traffic:dst_port = 80]",
       "cluster_id": null
-    },
-    {
-      "type": "ip_port",
-      "value": "207.148.1.194:443",
-      "family": "GammaLoad",
-      "kind": "c2",
-      "confidence": 95,
-      "first_seen": "2026-12-26T00:58:29Z",
-      "last_seen": "2026-12-28T18:32:23Z",
-      "last_verified": "2026-12-28T18:32:23Z",
-      "expires_at": "2027-01-11T18:32:23Z",
-      "ip": "207.148.1.194",
-      "port": 443,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '207.148.1.194' AND network-traffic:dst_port = 443]",
-      "cluster_id": "FM-C-1189"
     },
     {
       "type": "ip_port",
@@ -113794,22 +113762,6 @@
       "port": null,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[ipv4-addr:value = '47.104.218.223']",
-      "cluster_id": null
-    },
-    {
-      "type": "ip",
-      "value": "47.116.79.230",
-      "family": "Havoc",
-      "kind": "c2",
-      "confidence": 90,
-      "first_seen": "2026-12-25T00:47:54Z",
-      "last_seen": "2026-12-27T19:42:48Z",
-      "last_verified": "2026-12-27T19:42:48Z",
-      "expires_at": "2027-01-10T19:42:48Z",
-      "ip": "47.116.79.230",
-      "port": null,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[ipv4-addr:value = '47.116.79.230']",
       "cluster_id": null
     },
     {
@@ -114722,22 +114674,6 @@
       "port": 40056,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '47.104.218.223' AND network-traffic:dst_port = 40056]",
-      "cluster_id": null
-    },
-    {
-      "type": "ip_port",
-      "value": "47.116.79.230:60115",
-      "family": "Havoc",
-      "kind": "c2",
-      "confidence": 90,
-      "first_seen": "2026-12-25T00:47:54Z",
-      "last_seen": "2026-12-27T19:42:48Z",
-      "last_verified": "2026-12-27T19:42:48Z",
-      "expires_at": "2027-01-10T19:42:48Z",
-      "ip": "47.116.79.230",
-      "port": 60115,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '47.116.79.230' AND network-traffic:dst_port = 60115]",
       "cluster_id": null
     },
     {
@@ -118118,22 +118054,6 @@
     },
     {
       "type": "ip",
-      "value": "138.197.109.254",
-      "family": "Mythic",
-      "kind": "c2",
-      "confidence": 95,
-      "first_seen": "2026-12-26T03:47:30Z",
-      "last_seen": "2026-12-27T22:22:41Z",
-      "last_verified": "2026-12-27T05:40:41Z",
-      "expires_at": "2027-01-10T22:22:41Z",
-      "ip": "138.197.109.254",
-      "port": null,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[ipv4-addr:value = '138.197.109.254']",
-      "cluster_id": null
-    },
-    {
-      "type": "ip",
       "value": "138.197.31.70",
       "family": "Mythic",
       "kind": "c2",
@@ -119042,22 +118962,6 @@
       "port": 7443,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '137.184.226.134' AND network-traffic:dst_port = 7443]",
-      "cluster_id": null
-    },
-    {
-      "type": "ip_port",
-      "value": "138.197.109.254:7443",
-      "family": "Mythic",
-      "kind": "c2",
-      "confidence": 95,
-      "first_seen": "2026-12-26T03:47:30Z",
-      "last_seen": "2026-12-27T22:22:41Z",
-      "last_verified": "2026-12-27T05:40:41Z",
-      "expires_at": "2027-01-10T22:22:41Z",
-      "ip": "138.197.109.254",
-      "port": 7443,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '138.197.109.254' AND network-traffic:dst_port = 7443]",
       "cluster_id": null
     },
     {
@@ -126754,22 +126658,6 @@
       "port": 56001,
       "observable_type": "IPv4-Addr",
       "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '146.70.29.231' AND network-traffic:dst_port = 56001]",
-      "cluster_id": null
-    },
-    {
-      "type": "ip_port",
-      "value": "146.70.29.231:56002",
-      "family": "PureRAT",
-      "kind": "c2",
-      "confidence": 85,
-      "first_seen": "2026-10-01T07:46:10Z",
-      "last_seen": "2026-12-27T19:37:00Z",
-      "last_verified": "2026-12-27T19:37:00Z",
-      "expires_at": "2027-01-10T19:37:00Z",
-      "ip": "146.70.29.231",
-      "port": 56002,
-      "observable_type": "IPv4-Addr",
-      "stix_pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '146.70.29.231' AND network-traffic:dst_port = 56002]",
       "cluster_id": null
     },
     {

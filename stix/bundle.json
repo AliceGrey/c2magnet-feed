@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--11ba6da4-2f89-5ee1-90d0-a1a2216246e7",
+ "id": "bundle--2754aee3-7a30-52f1-81c3-79e948c00255",
  "objects": [
   {
    "type": "identity",
@@ -239,7 +239,7 @@
    "is_family": true,
    "spec_version": "2.1",
    "created": "2026-09-08T02:29:03.000Z",
-   "modified": "2026-12-30T23:07:35.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -255,7 +255,7 @@
    "is_family": true,
    "spec_version": "2.1",
    "created": "2026-11-02T06:32:43.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -341950,77 +341950,6 @@
   {
    "type": "ipv4-addr",
    "spec_version": "2.1",
-   "id": "ipv4-addr--c8caceac-0d26-5dfd-9e51-f4b29913d84f",
-   "value": "101.201.107.196",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--77e252a5-60a5-5749-b900-eaccb14d292c",
-   "name": "101.201.107.196",
-   "description": "FRP ost infrastructure: 101.201.107.196. Last observed 2026-12-24T01:31:49Z, last verified live 2026-12-24T01:31:49Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '101.201.107.196']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-10-03T05:12:31Z",
-   "valid_until": "2027-01-07T01:31:49Z",
-   "confidence": 90,
-   "labels": [
-    "frp",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 90,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-10-03T05:12:31.000Z",
-   "modified": "2026-12-24T02:07:34.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "id": "relationship--423422c6-2bb3-5a1b-8feb-4f9c823717a9",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--77e252a5-60a5-5749-b900-eaccb14d292c",
-   "target_ref": "malware--0bcaba74-a1a9-501f-bfb3-b32082e6999f",
-   "spec_version": "2.1",
-   "created": "2026-10-03T05:12:31.000Z",
-   "modified": "2026-12-24T02:07:34.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "id": "relationship--a6bf4afb-c151-5876-89d9-dfe66ce6baca",
-   "relationship_type": "based-on",
-   "source_ref": "indicator--77e252a5-60a5-5749-b900-eaccb14d292c",
-   "target_ref": "ipv4-addr--c8caceac-0d26-5dfd-9e51-f4b29913d84f",
-   "spec_version": "2.1",
-   "created": "2026-10-03T05:12:31.000Z",
-   "modified": "2026-12-24T02:07:34.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "ipv4-addr",
-   "spec_version": "2.1",
    "id": "ipv4-addr--88fdf3fd-d38e-54f2-a68e-ba6d7f4cd447",
    "value": "101.201.210.222",
    "object_marking_refs": [
@@ -399324,68 +399253,6 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--8df1ee4b-b7cd-573b-8645-0dbcdf097ab9",
-   "name": "101.201.107.196:80",
-   "description": "FRP ost infrastructure: 101.201.107.196 port 80. Last observed 2026-12-24T01:31:49Z, last verified live 2026-12-24T01:31:49Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '101.201.107.196' AND network-traffic:dst_port = 80]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-10-03T05:12:31Z",
-   "valid_until": "2027-01-07T01:31:49Z",
-   "confidence": 90,
-   "labels": [
-    "frp",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 90,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-10-03T05:12:31.000Z",
-   "modified": "2026-12-24T02:07:34.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "id": "relationship--871c1703-d4f3-5135-9052-e6c227dc24e1",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--8df1ee4b-b7cd-573b-8645-0dbcdf097ab9",
-   "target_ref": "malware--0bcaba74-a1a9-501f-bfb3-b32082e6999f",
-   "spec_version": "2.1",
-   "created": "2026-10-03T05:12:31.000Z",
-   "modified": "2026-12-24T02:07:34.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "id": "relationship--d24ef021-ddff-50db-87e7-fc34483d19de",
-   "relationship_type": "based-on",
-   "source_ref": "indicator--8df1ee4b-b7cd-573b-8645-0dbcdf097ab9",
-   "target_ref": "ipv4-addr--c8caceac-0d26-5dfd-9e51-f4b29913d84f",
-   "spec_version": "2.1",
-   "created": "2026-10-03T05:12:31.000Z",
-   "modified": "2026-12-24T02:07:34.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
    "id": "indicator--ef27a237-ca2e-5c92-88af-e4f74ff6fb36",
    "name": "101.201.210.222:17500",
    "description": "FRP ost infrastructure: 101.201.210.222 port 17500. Last observed 2026-12-28T16:03:58Z, last verified live 2026-12-28T16:03:58Z.",
@@ -451000,7 +450867,7 @@
    "type": "indicator",
    "id": "indicator--0bc64baf-5318-5c7b-8d5c-0fed1e947e7a",
    "name": "agfc.harper18.workers.dev",
-   "description": "GammaLoad c2 infrastructure: agfc.harper18.workers.dev. Last observed 2026-12-31T00:48:07Z, last verified live 2026-12-31T00:48:07Z.",
+   "description": "GammaLoad c2 infrastructure: agfc.harper18.workers.dev. Last observed 2026-12-31T03:08:06Z, last verified live 2026-12-31T03:08:06Z.",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -451008,7 +450875,7 @@
    "pattern_type": "stix",
    "pattern_version": "2.1",
    "valid_from": "2026-11-02T06:32:43Z",
-   "valid_until": "2027-01-14T00:48:07Z",
+   "valid_until": "2027-01-14T03:08:06Z",
    "confidence": 90,
    "labels": [
     "c2",
@@ -451024,7 +450891,7 @@
    "x_opencti_main_observable_type": "Domain-Name",
    "spec_version": "2.1",
    "created": "2026-11-02T06:32:43.000Z",
-   "modified": "2026-12-31T01:07:40.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451038,7 +450905,7 @@
    "target_ref": "malware--87a1d38b-fc64-5dad-b529-12d401a168e5",
    "spec_version": "2.1",
    "created": "2026-11-02T06:32:43.000Z",
-   "modified": "2026-12-31T01:07:40.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451052,7 +450919,7 @@
    "target_ref": "domain-name--92900618-19b8-5b46-95c6-a5122d46430a",
    "spec_version": "2.1",
    "created": "2026-11-02T06:32:43.000Z",
-   "modified": "2026-12-31T01:07:40.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451071,7 +450938,7 @@
    "type": "indicator",
    "id": "indicator--35c5d481-770c-5bc7-97ac-984230202c9a",
    "name": "eyesarelying.online",
-   "description": "GammaLoad c2 infrastructure: eyesarelying.online. Last observed 2026-12-31T02:08:06Z, last verified live 2026-12-31T02:08:06Z.",
+   "description": "GammaLoad c2 infrastructure: eyesarelying.online. Last observed 2026-12-31T02:47:07Z, last verified live 2026-12-31T02:47:07Z.",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -451079,7 +450946,7 @@
    "pattern_type": "stix",
    "pattern_version": "2.1",
    "valid_from": "2026-11-15T15:53:49Z",
-   "valid_until": "2027-01-14T02:08:06Z",
+   "valid_until": "2027-01-14T02:47:07Z",
    "confidence": 90,
    "labels": [
     "c2",
@@ -451095,7 +450962,7 @@
    "x_opencti_main_observable_type": "Domain-Name",
    "spec_version": "2.1",
    "created": "2026-11-15T15:53:49.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451109,7 +450976,7 @@
    "target_ref": "malware--87a1d38b-fc64-5dad-b529-12d401a168e5",
    "spec_version": "2.1",
    "created": "2026-11-15T15:53:49.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451123,7 +450990,7 @@
    "target_ref": "domain-name--80c9ec28-f744-5f7f-90f3-8086670039eb",
    "spec_version": "2.1",
    "created": "2026-11-15T15:53:49.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451213,7 +451080,7 @@
    "type": "indicator",
    "id": "indicator--7dc5d339-ddca-5259-bd41-4ab87b164d9e",
    "name": "razletata.pro",
-   "description": "GammaLoad c2 infrastructure: razletata.pro. Last observed 2026-12-31T02:08:06Z, last verified live 2026-12-31T02:08:06Z.",
+   "description": "GammaLoad c2 infrastructure: razletata.pro. Last observed 2026-12-31T03:08:06Z, last verified live 2026-12-31T03:08:06Z.",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -451221,7 +451088,7 @@
    "pattern_type": "stix",
    "pattern_version": "2.1",
    "valid_from": "2026-12-18T15:02:09Z",
-   "valid_until": "2027-01-14T02:08:06Z",
+   "valid_until": "2027-01-14T03:08:06Z",
    "confidence": 95,
    "labels": [
     "c2",
@@ -451237,7 +451104,7 @@
    "x_opencti_main_observable_type": "Domain-Name",
    "spec_version": "2.1",
    "created": "2026-12-18T15:02:09.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451251,7 +451118,7 @@
    "target_ref": "malware--87a1d38b-fc64-5dad-b529-12d401a168e5",
    "spec_version": "2.1",
    "created": "2026-12-18T15:02:09.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -451265,7 +451132,7 @@
    "target_ref": "domain-name--05c48a1e-f15a-5e94-8241-cc20dd1408cf",
    "spec_version": "2.1",
    "created": "2026-12-18T15:02:09.000Z",
-   "modified": "2026-12-31T02:07:34.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -719203,6 +719070,40 @@
   },
   {
    "type": "indicator",
+   "id": "indicator--77e252a5-60a5-5749-b900-eaccb14d292c",
+   "name": "101.201.107.196",
+   "description": "FRP ost infrastructure: 101.201.107.196. Last observed 2026-12-24T01:31:49Z, last verified live 2026-12-24T01:31:49Z. No longer observed since 2026-12-31T03:07:32Z.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '101.201.107.196']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-10-03T05:12:31Z",
+   "valid_until": "2026-12-31T03:07:32Z",
+   "confidence": 90,
+   "labels": [
+    "frp",
+    "ost"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "command-and-control"
+    }
+   ],
+   "x_opencti_score": 90,
+   "x_opencti_main_observable_type": "IPv4-Addr",
+   "spec_version": "2.1",
+   "created": "2026-10-03T05:12:31.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
+   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
    "id": "indicator--0f438ae6-dbfd-5d6b-ba85-bc567cb3986c",
    "name": "101.201.123.181",
    "description": "Sliver c2 infrastructure: 101.201.123.181. Last observed 2026-12-03T06:31:45Z, last verified live 2026-12-03T06:31:45Z. No longer observed since 2026-12-05T14:07:33Z.",
@@ -721716,74 +721617,6 @@
    "spec_version": "2.1",
    "created": "2026-11-28T06:47:07.000Z",
    "modified": "2026-12-03T10:07:49.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--a9dd27bb-40a6-5875-af59-050423c8e0cc",
-   "name": "103.101.176.211",
-   "description": "ARTEX ost infrastructure: 103.101.176.211. Last observed 2026-11-28T19:16:47Z, last verified live 2026-11-28T19:16:47Z. No longer observed since 2026-12-01T02:07:35Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '103.101.176.211']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T10:23:31Z",
-   "valid_until": "2026-12-01T02:07:35Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T10:23:31.000Z",
-   "modified": "2026-12-01T02:07:35.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--a7f50175-690c-503c-b3a4-9631ab3e7f47",
-   "name": "103.101.176.212",
-   "description": "ARTEX ost infrastructure: 103.101.176.212. Last observed 2026-11-28T19:16:47Z, last verified live 2026-11-28T19:16:47Z. No longer observed since 2026-12-01T02:07:35Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '103.101.176.212']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T04:22:06Z",
-   "valid_until": "2026-12-01T02:07:35Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T04:22:06.000Z",
-   "modified": "2026-12-01T02:07:35.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -784221,74 +784054,6 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--4bbdaee8-4366-50c3-99be-760c2c1cc35d",
-   "name": "156.252.60.131",
-   "description": "ARTEX ost infrastructure: 156.252.60.131. Last observed 2026-11-28T19:17:51Z, last verified live 2026-11-28T19:17:51Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '156.252.60.131']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T18:30:10Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T18:30:10.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--dcb89d27-892f-5ead-be39-05f214ef9b7b",
-   "name": "156.252.60.132",
-   "description": "ARTEX ost infrastructure: 156.252.60.132. Last observed 2026-11-28T19:17:51Z, last verified live 2026-11-28T19:17:51Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '156.252.60.132']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T15:43:35Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T15:43:35.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
    "id": "indicator--d976d379-a4af-584e-8230-4b1b0d039532",
    "name": "156.252.60.219",
    "description": "DcRat c2 infrastructure: 156.252.60.219. Last observed 2026-12-15T14:56:32Z, last verified live 2026-12-15T14:56:32Z. No longer observed since 2026-12-17T22:07:33Z.",
@@ -784452,40 +784217,6 @@
    "spec_version": "2.1",
    "created": "2026-11-27T07:17:37.000Z",
    "modified": "2026-12-03T04:07:37.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c6234c30-c223-526f-915e-b3446e499707",
-   "name": "156.252.63.21",
-   "description": "ARTEX ost infrastructure: 156.252.63.21. Last observed 2026-11-28T19:57:59Z, last verified live 2026-11-28T19:22:38Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '156.252.63.21']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T06:24:51Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T06:24:51.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -797791,40 +797522,6 @@
    "spec_version": "2.1",
    "created": "2026-12-04T15:46:23.000Z",
    "modified": "2026-12-09T20:08:00.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--04eec21a-05e3-5a62-ac8a-211028691453",
-   "name": "182.150.172.138",
-   "description": "ARTEX ost infrastructure: 182.150.172.138. Last observed 2026-11-28T19:19:31Z, last verified live 2026-11-28T19:19:31Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '182.150.172.138']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T18:55:37Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T18:55:37.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -841661,74 +841358,6 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--89419294-8739-5984-b31e-f8339be86f4f",
-   "name": "38.46.13.51",
-   "description": "ARTEX ost infrastructure: 38.46.13.51. Last observed 2026-11-28T19:22:44Z, last verified live 2026-11-28T19:22:44Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '38.46.13.51']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T03:44:37Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T03:44:37.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--b3cb31d6-fbe5-5ba0-8ceb-69a885d56add",
-   "name": "38.46.13.54",
-   "description": "ARTEX ost infrastructure: 38.46.13.54. Last observed 2026-11-28T19:22:44Z, last verified live 2026-11-28T19:22:44Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '38.46.13.54']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T06:16:55Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T06:16:55.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
    "id": "indicator--5f1b438f-c8cc-56ee-a2ef-b1c9f4daca53",
    "name": "38.46.15.203",
    "description": "VShell c2 infrastructure: 38.46.15.203. Last observed 2026-12-04T08:40:04Z, last verified live 2026-12-04T06:41:16Z. No longer observed since 2026-12-06T14:07:35Z.",
@@ -861348,108 +860977,6 @@
    "spec_version": "2.1",
    "created": "2026-10-03T05:12:43.000Z",
    "modified": "2026-12-30T16:07:37.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c988c9ef-daa0-5b76-9bc8-0e3002f75fb6",
-   "name": "43.229.213.122",
-   "description": "ARTEX ost infrastructure: 43.229.213.122. Last observed 2026-11-28T18:33:19Z, last verified live 2026-11-28T18:33:19Z. No longer observed since 2026-12-01T02:07:35Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '43.229.213.122']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-20T15:56:50Z",
-   "valid_until": "2026-12-01T02:07:35Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-20T15:56:50.000Z",
-   "modified": "2026-12-01T02:07:35.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--cb959947-a0dd-5a01-a801-7821c73697bd",
-   "name": "43.229.213.124",
-   "description": "ARTEX ost infrastructure: 43.229.213.124. Last observed 2026-11-28T19:33:54Z, last verified live 2026-11-28T19:33:54Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '43.229.213.124']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-21T15:42:10Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-21T15:42:10.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--e04aecf1-7acb-54ac-9f0f-c545d2dad286",
-   "name": "43.229.213.125",
-   "description": "ARTEX ost infrastructure: 43.229.213.125. Last observed 2026-11-28T19:40:40Z, last verified live 2026-11-28T19:40:40Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '43.229.213.125']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-21T15:44:04Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-21T15:44:04.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -922417,40 +921944,6 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--9a04a5ab-fabe-524c-bb20-50bafd343f2e",
-   "name": "96.30.193.16",
-   "description": "ARTEX ost infrastructure: 96.30.193.16. Last observed 2026-11-28T19:18:24Z, last verified live 2026-11-28T19:18:24Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '96.30.193.16']",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T22:28:18Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T22:28:18.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
    "id": "indicator--ae254c68-f61e-5efd-8204-ed791d1275a3",
    "name": "96.44.157.146",
    "description": "ARTEX ost infrastructure: 96.44.157.146. Last observed 2026-12-08T12:40:56Z, last verified live 2026-12-08T12:03:18Z. No longer observed since 2026-12-10T19:07:36Z.",
@@ -924824,6 +924317,40 @@
    "spec_version": "2.1",
    "created": "2026-10-03T05:12:32.000Z",
    "modified": "2026-12-30T23:07:35.000Z",
+   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--8df1ee4b-b7cd-573b-8645-0dbcdf097ab9",
+   "name": "101.201.107.196:80",
+   "description": "FRP ost infrastructure: 101.201.107.196 port 80. Last observed 2026-12-24T01:31:49Z, last verified live 2026-12-24T01:31:49Z. No longer observed since 2026-12-31T03:07:32Z.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '101.201.107.196' AND network-traffic:dst_port = 80]",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-10-03T05:12:31Z",
+   "valid_until": "2026-12-31T03:07:32Z",
+   "confidence": 90,
+   "labels": [
+    "frp",
+    "ost"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "command-and-control"
+    }
+   ],
+   "x_opencti_score": 90,
+   "x_opencti_main_observable_type": "IPv4-Addr",
+   "spec_version": "2.1",
+   "created": "2026-10-03T05:12:31.000Z",
+   "modified": "2026-12-31T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -928873,74 +928400,6 @@
    "spec_version": "2.1",
    "created": "2026-11-28T06:47:07.000Z",
    "modified": "2026-12-03T10:07:49.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--e4557abd-8352-5df2-a642-2108d88d53c1",
-   "name": "103.101.176.211:8787",
-   "description": "ARTEX ost infrastructure: 103.101.176.211 port 8787. Last observed 2026-11-28T19:16:47Z, last verified live 2026-11-28T19:16:47Z. No longer observed since 2026-12-01T02:07:35Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '103.101.176.211' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T10:23:31Z",
-   "valid_until": "2026-12-01T02:07:35Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T10:23:31.000Z",
-   "modified": "2026-12-01T02:07:35.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--ffeb6fb6-be10-5663-8afa-f08d1af2209e",
-   "name": "103.101.176.212:8787",
-   "description": "ARTEX ost infrastructure: 103.101.176.212 port 8787. Last observed 2026-11-28T19:16:47Z, last verified live 2026-11-28T19:16:47Z. No longer observed since 2026-12-01T02:07:35Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '103.101.176.212' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T04:22:06Z",
-   "valid_until": "2026-12-01T02:07:35Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T04:22:06.000Z",
-   "modified": "2026-12-01T02:07:35.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1011246,74 +1010705,6 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--dbe0ae72-ee49-5403-851c-a168a66147ac",
-   "name": "156.252.60.131:8787",
-   "description": "ARTEX ost infrastructure: 156.252.60.131 port 8787. Last observed 2026-11-28T19:17:51Z, last verified live 2026-11-28T19:17:51Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '156.252.60.131' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T18:30:10Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T18:30:10.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--19d3d485-15fe-5230-91d8-ecce9646ae74",
-   "name": "156.252.60.132:8787",
-   "description": "ARTEX ost infrastructure: 156.252.60.132 port 8787. Last observed 2026-11-28T19:17:51Z, last verified live 2026-11-28T19:17:51Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '156.252.60.132' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-28T15:43:35Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-28T15:43:35.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
    "id": "indicator--9d60e797-be64-55da-9046-a77dec8a5775",
    "name": "156.252.60.219:8001",
    "description": "DcRat c2 infrastructure: 156.252.60.219 port 8001. Last observed 2026-12-15T14:56:32Z, last verified live 2026-12-15T14:56:32Z. No longer observed since 2026-12-17T22:07:33Z.",
@@ -1011477,40 +1010868,6 @@
    "spec_version": "2.1",
    "created": "2026-11-27T07:17:37.000Z",
    "modified": "2026-12-03T04:07:37.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--d81717b6-091f-5703-85c6-6383430490c5",
-   "name": "156.252.63.21:8787",
-   "description": "ARTEX ost infrastructure: 156.252.63.21 port 8787. Last observed 2026-11-28T19:57:59Z, last verified live 2026-11-28T19:22:38Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '156.252.63.21' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T06:24:51Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T06:24:51.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1029161,40 +1028518,6 @@
    "spec_version": "2.1",
    "created": "2026-12-04T15:46:23.000Z",
    "modified": "2026-12-09T20:08:00.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--fd645eeb-eede-57e7-88d8-e0a5990c9674",
-   "name": "182.150.172.138:33327",
-   "description": "ARTEX ost infrastructure: 182.150.172.138 port 33327. Last observed 2026-11-28T19:19:31Z, last verified live 2026-11-28T19:19:31Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '182.150.172.138' AND network-traffic:dst_port = 33327]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T18:55:37Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T18:55:37.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1088820,74 +1088143,6 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--7cd468d8-98d2-5186-a4f8-a435970336d0",
-   "name": "38.46.13.51:8787",
-   "description": "ARTEX ost infrastructure: 38.46.13.51 port 8787. Last observed 2026-11-28T19:22:44Z, last verified live 2026-11-28T19:22:44Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '38.46.13.51' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T03:44:37Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T03:44:37.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--ec49504d-ba44-567b-af43-6009378ecc68",
-   "name": "38.46.13.54:8787",
-   "description": "ARTEX ost infrastructure: 38.46.13.54 port 8787. Last observed 2026-11-28T19:22:44Z, last verified live 2026-11-28T19:22:44Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '38.46.13.54' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T06:16:55Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T06:16:55.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
    "id": "indicator--a50c3252-cc48-5ff6-b2be-cf5a5e19538f",
    "name": "38.46.15.202:5454",
    "description": "VShell c2 infrastructure: 38.46.15.202 port 5454. Last observed 2026-12-04T02:46:45Z, last verified live 2026-12-04T02:46:45Z. No longer observed since 2026-12-06T10:07:41Z.",
@@ -1112239,108 +1111494,6 @@
    "spec_version": "2.1",
    "created": "2026-10-03T05:12:43.000Z",
    "modified": "2026-12-30T16:07:37.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--a76e7b54-2d1e-5b99-8fde-6bce278191f8",
-   "name": "43.229.213.122:8787",
-   "description": "ARTEX ost infrastructure: 43.229.213.122 port 8787. Last observed 2026-11-28T18:33:19Z, last verified live 2026-11-28T18:33:19Z. No longer observed since 2026-12-01T02:07:35Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '43.229.213.122' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-20T15:56:50Z",
-   "valid_until": "2026-12-01T02:07:35Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-20T15:56:50.000Z",
-   "modified": "2026-12-01T02:07:35.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--6b716e65-0369-59e9-8f70-1c1279eafc10",
-   "name": "43.229.213.124:8787",
-   "description": "ARTEX ost infrastructure: 43.229.213.124 port 8787. Last observed 2026-11-28T19:33:54Z, last verified live 2026-11-28T19:33:54Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '43.229.213.124' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-21T15:42:10Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-21T15:42:10.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--08a0c451-f89e-57cf-a498-593e255d2d86",
-   "name": "43.229.213.125:8787",
-   "description": "ARTEX ost infrastructure: 43.229.213.125 port 8787. Last observed 2026-11-28T19:40:40Z, last verified live 2026-11-28T19:40:40Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '43.229.213.125' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-21T15:44:04Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-21T15:44:04.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1185619,40 +1184772,6 @@
    "spec_version": "2.1",
    "created": "2026-11-10T18:02:02.000Z",
    "modified": "2026-12-04T14:07:35.000Z",
-   "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c8e7d1a8-cdde-5d05-9d7f-41cacb499412",
-   "name": "96.30.193.16:8787",
-   "description": "ARTEX ost infrastructure: 96.30.193.16 port 8787. Last observed 2026-11-28T19:18:24Z, last verified live 2026-11-28T19:18:24Z. No longer observed since 2026-12-01T03:07:32Z.",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '96.30.193.16' AND network-traffic:dst_port = 8787]",
-   "pattern_type": "stix",
-   "pattern_version": "2.1",
-   "valid_from": "2026-11-27T22:28:18Z",
-   "valid_until": "2026-12-01T03:07:32Z",
-   "confidence": 80,
-   "labels": [
-    "artex",
-    "ost"
-   ],
-   "kill_chain_phases": [
-    {
-     "kill_chain_name": "mitre-attack",
-     "phase_name": "command-and-control"
-    }
-   ],
-   "x_opencti_score": 80,
-   "x_opencti_main_observable_type": "IPv4-Addr",
-   "spec_version": "2.1",
-   "created": "2026-11-27T22:28:18.000Z",
-   "modified": "2026-12-01T03:07:32.000Z",
    "created_by_ref": "identity--45407c04-9912-5ef5-8281-892788d03ee2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"

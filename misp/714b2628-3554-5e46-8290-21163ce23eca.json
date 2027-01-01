@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798816058",
-  "publish_timestamp": "1798816058",
+  "timestamp": "1798819660",
+  "publish_timestamp": "1798819660",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -35,10 +35,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798816058",
+    "timestamp": "1798819660",
     "first_seen": "2026-11-02T06:32:43+00:00",
-    "last_seen": "2027-01-01T15:08:06+00:00",
-    "comment": "GammaLoad c2; confidence 90; last verified live 2027-01-01T15:08:06Z; expires 2027-01-15T15:08:06Z",
+    "last_seen": "2027-01-01T16:08:07+00:00",
+    "comment": "GammaLoad c2; confidence 90; last verified live 2027-01-01T16:08:07Z; expires 2027-01-15T16:08:07Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -64,24 +64,6 @@
     ]
    },
    {
-    "uuid": "c5b8e84c-ff2b-521f-afab-2142895cf650",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "kiyosaki.pro",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1797610053",
-    "first_seen": "2026-11-15T12:10:39+00:00",
-    "last_seen": "2026-12-18T15:10:08+00:00",
-    "comment": "GammaLoad c2; confidence 95; last verified live 2026-12-18T15:10:08Z; expires 2027-01-01T15:10:08Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
     "uuid": "85e105cb-6677-5b93-bb41-6489a2272534",
     "type": "domain",
     "category": "Network activity",
@@ -89,10 +71,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798816058",
+    "timestamp": "1798819660",
     "first_seen": "2026-12-18T15:02:09+00:00",
-    "last_seen": "2027-01-01T15:08:06+00:00",
-    "comment": "GammaLoad c2; confidence 95; last verified live 2027-01-01T15:08:06Z; expires 2027-01-15T15:08:06Z",
+    "last_seen": "2027-01-01T16:08:07+00:00",
+    "comment": "GammaLoad c2; confidence 95; last verified live 2027-01-01T16:08:07Z; expires 2027-01-15T16:08:07Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""
@@ -345,6 +327,24 @@
     "first_seen": "2026-12-11T14:42:34+00:00",
     "last_seen": "2026-12-28T20:57:05+00:00",
     "comment": "GammaLoad c2; confidence 95; last verified live 2026-12-28T20:57:05Z; expires 2027-01-11T20:57:05Z; cluster FM-C-1189",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
+     }
+    ]
+   },
+   {
+    "uuid": "c5b8e84c-ff2b-521f-afab-2142895cf650",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "kiyosaki.pro",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798819660",
+    "first_seen": "2026-11-15T12:10:39+00:00",
+    "last_seen": "2026-12-18T15:10:08+00:00",
+    "comment": "GammaLoad c2; confidence 95; last verified live 2026-12-18T15:10:08Z; expires 2027-01-01T15:10:08Z; no longer observed since 2027-01-01T16:07:40Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""

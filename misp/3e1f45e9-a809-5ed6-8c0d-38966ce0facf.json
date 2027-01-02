@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798870057",
-  "publish_timestamp": "1798870057",
+  "timestamp": "1798873658",
+  "publish_timestamp": "1798873658",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -1294,6 +1294,24 @@
     ]
    },
    {
+    "uuid": "aed8e9c9-4692-598e-a392-346a94b05277",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "152.67.109.205",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798873658",
+    "first_seen": "2026-11-10T21:12:50+00:00",
+    "last_seen": "2027-01-02T06:16:23+00:00",
+    "comment": "Sliver c2; confidence 85; last verified live 2027-01-02T06:16:23Z; expires 2027-01-16T06:16:23Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "d36953ec-d73f-53b2-b466-49362c481009",
     "type": "ip-dst",
     "category": "Network activity",
@@ -2363,13 +2381,13 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798740496",
+    "timestamp": "1798873658",
     "first_seen": "2026-09-17T03:43:55+00:00",
-    "last_seen": "2026-12-31T10:30:44+00:00",
-    "comment": "Sliver c2; confidence 90; last verified live 2026-12-08T01:40:08Z; expires 2027-01-14T10:30:44Z; cluster FM-C-0327",
+    "last_seen": "2027-01-02T06:46:32+00:00",
+    "comment": "Sliver c2; confidence 95; last verified live 2027-01-02T06:46:32Z; expires 2027-01-16T06:46:32Z; cluster FM-C-0327",
     "Tag": [
      {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
      }
     ]
    },
@@ -5992,6 +6010,24 @@
     ]
    },
    {
+    "uuid": "cb45cd7a-98de-541a-acc2-754ae1e2072c",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "152.67.109.205|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798873658",
+    "first_seen": "2026-11-10T21:12:50+00:00",
+    "last_seen": "2027-01-02T06:16:23+00:00",
+    "comment": "Sliver c2; confidence 85; last verified live 2027-01-02T06:16:23Z; expires 2027-01-16T06:16:23Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "2dd66cd9-8f2e-50e8-875c-c7dae759d4ce",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -7320,6 +7356,24 @@
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "997a89e5-dfd0-56f1-8909-bec31bbdd7d8",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "196.251.121.120|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798873658",
+    "first_seen": "2026-10-21T18:52:48+00:00",
+    "last_seen": "2027-01-02T06:46:32+00:00",
+    "comment": "Sliver c2; confidence 95; last verified live 2027-01-02T06:46:32Z; expires 2027-01-16T06:46:32Z; cluster FM-C-0327",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"almost-certain\""
      }
     ]
    },
@@ -14805,24 +14859,6 @@
     "first_seen": "2026-11-02T03:45:37+00:00",
     "last_seen": "2026-12-02T08:32:52+00:00",
     "comment": "Sliver c2; confidence 95; last verified live 2026-12-02T08:32:52Z; expires 2026-12-16T08:32:52Z; no longer observed since 2026-12-04T16:07:35Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"almost-certain\""
-     }
-    ]
-   },
-   {
-    "uuid": "997a89e5-dfd0-56f1-8909-bec31bbdd7d8",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "196.251.121.120|443",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1796893649",
-    "first_seen": "2026-10-21T18:52:48+00:00",
-    "last_seen": "2026-12-31T10:30:44+00:00",
-    "comment": "Sliver c2; confidence 95; last verified live 2026-12-08T01:40:08Z; expires 2027-01-14T10:30:44Z; cluster FM-C-0327; no longer observed since 2026-12-10T09:07:29Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"almost-certain\""

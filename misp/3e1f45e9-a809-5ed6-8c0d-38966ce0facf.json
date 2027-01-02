@@ -7,8 +7,8 @@
   "threat_level_id": "2",
   "distribution": "3",
   "published": true,
-  "timestamp": "1798866456",
-  "publish_timestamp": "1798866456",
+  "timestamp": "1798870057",
+  "publish_timestamp": "1798870057",
   "extends_uuid": "",
   "protected": null,
   "Orgc": {
@@ -1193,10 +1193,10 @@
     "to_ids": true,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1798736911",
+    "timestamp": "1798870057",
     "first_seen": "2026-09-30T17:07:16+00:00",
-    "last_seen": "2026-12-31T07:00:39+00:00",
-    "comment": "Sliver c2; confidence 90; last verified live 2026-12-13T12:31:19Z; expires 2027-01-14T07:00:39Z",
+    "last_seen": "2027-01-02T05:46:19+00:00",
+    "comment": "Sliver c2; confidence 90; last verified live 2027-01-02T05:46:19Z; expires 2027-01-16T05:46:19Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -4336,24 +4336,6 @@
     ]
    },
    {
-    "uuid": "26a892aa-a239-5369-89cf-43fac49945ab",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "89.106.83.136",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798736911",
-    "first_seen": "2026-09-30T17:07:16+00:00",
-    "last_seen": "2026-12-30T19:17:22+00:00",
-    "comment": "Sliver c2; confidence 90; last verified live 2026-11-03T04:41:46Z; expires 2027-01-13T19:17:22Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "f56136d4-94ad-541a-9b20-df6904c8a84a",
     "type": "ip-dst",
     "category": "Network activity",
@@ -5877,6 +5859,24 @@
     "first_seen": "2026-09-30T17:07:16+00:00",
     "last_seen": "2026-12-30T18:43:20+00:00",
     "comment": "Sliver c2; confidence 90; last verified live 2026-11-03T04:40:59Z; expires 2027-01-13T18:43:20Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "4ce18cc4-42fd-57cf-8772-ad117e4825a5",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "15.235.166.83|443",
+    "to_ids": true,
+    "deleted": false,
+    "distribution": "5",
+    "timestamp": "1798870057",
+    "first_seen": "2026-10-05T04:04:22+00:00",
+    "last_seen": "2027-01-02T05:46:19+00:00",
+    "comment": "Sliver c2; confidence 85; last verified live 2027-01-02T05:46:19Z; expires 2027-01-16T05:46:19Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -9700,24 +9700,6 @@
     ]
    },
    {
-    "uuid": "45994923-7149-5e89-8a63-474ed7c81806",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "89.106.83.136|36366",
-    "to_ids": true,
-    "deleted": false,
-    "distribution": "5",
-    "timestamp": "1798736911",
-    "first_seen": "2026-09-30T17:07:16+00:00",
-    "last_seen": "2026-12-30T19:17:22+00:00",
-    "comment": "Sliver c2; confidence 90; last verified live 2026-11-03T04:41:46Z; expires 2027-01-13T19:17:22Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "6324c396-6658-543b-b68d-862cda0ae692",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -12724,6 +12706,24 @@
     ]
    },
    {
+    "uuid": "26a892aa-a239-5369-89cf-43fac49945ab",
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "89.106.83.136",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798870057",
+    "first_seen": "2026-09-30T17:07:16+00:00",
+    "last_seen": "2026-12-30T19:17:22+00:00",
+    "comment": "Sliver c2; confidence 90; last verified live 2026-11-03T04:41:46Z; expires 2027-01-13T19:17:22Z; no longer observed since 2027-01-02T06:07:37Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
     "uuid": "1af510b7-9c0d-54f3-aa83-ecbbd6a8d8aa",
     "type": "ip-dst",
     "category": "Network activity",
@@ -13743,24 +13743,6 @@
     "first_seen": "2026-10-17T16:42:21+00:00",
     "last_seen": "2026-12-31T14:19:45+00:00",
     "comment": "Sliver c2; confidence 90; last verified live 2026-11-03T22:40:50Z; expires 2027-01-14T14:19:45Z; no longer observed since 2026-12-13T14:07:26Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
-    "uuid": "4ce18cc4-42fd-57cf-8772-ad117e4825a5",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "15.235.166.83|443",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1797365256",
-    "first_seen": "2026-10-05T04:04:22+00:00",
-    "last_seen": "2026-12-31T07:00:39+00:00",
-    "comment": "Sliver c2; confidence 90; last verified live 2026-12-13T12:31:19Z; expires 2027-01-14T07:00:39Z; no longer observed since 2026-12-15T20:07:36Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""
@@ -16281,6 +16263,24 @@
     "first_seen": "2026-10-08T00:13:37+00:00",
     "last_seen": "2026-12-17T05:32:24+00:00",
     "comment": "Sliver c2; confidence 85; last verified live 2026-12-17T05:32:24Z; expires 2026-12-31T05:32:24Z; no longer observed since 2026-12-19T13:07:29Z",
+    "Tag": [
+     {
+      "name": "estimative-language:likelihood-probability=\"very-likely\""
+     }
+    ]
+   },
+   {
+    "uuid": "45994923-7149-5e89-8a63-474ed7c81806",
+    "type": "ip-dst|port",
+    "category": "Network activity",
+    "value": "89.106.83.136|36366",
+    "to_ids": false,
+    "deleted": true,
+    "distribution": "5",
+    "timestamp": "1798870057",
+    "first_seen": "2026-09-30T17:07:16+00:00",
+    "last_seen": "2026-12-30T19:17:22+00:00",
+    "comment": "Sliver c2; confidence 90; last verified live 2026-11-03T04:41:46Z; expires 2027-01-13T19:17:22Z; no longer observed since 2027-01-02T06:07:37Z",
     "Tag": [
      {
       "name": "estimative-language:likelihood-probability=\"very-likely\""

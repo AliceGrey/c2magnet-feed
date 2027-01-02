@@ -2,7 +2,7 @@
  "Event": {
   "uuid": "b0fed4f0-43b5-5415-b968-2c6c69ac3bba",
   "info": "C2Magnet: Havoc C2 infrastructure",
-  "date": "2026-09-07",
+  "date": "2026-09-08",
   "analysis": "1",
   "threat_level_id": "2",
   "distribution": "3",
@@ -2338,24 +2338,6 @@
     ]
    },
    {
-    "uuid": "3b578021-d930-5d90-8222-c939eb3b02a3",
-    "type": "ip-dst",
-    "category": "Network activity",
-    "value": "212.103.26.10",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1796310454",
-    "first_seen": "2026-09-07T12:35:10+00:00",
-    "last_seen": "2026-12-01T07:48:22+00:00",
-    "comment": "Havoc c2; confidence 90; last verified live 2026-12-01T07:48:22Z; expires 2026-12-15T07:48:22Z; no longer observed since 2026-12-03T15:07:34Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "dad7557a-814d-5209-a92e-84c8609b05e5",
     "type": "ip-dst",
     "category": "Network activity",
@@ -3382,24 +3364,6 @@
     ]
    },
    {
-    "uuid": "8c519363-bc32-5114-8a3a-f2e378d74419",
-    "type": "ip-dst|port",
-    "category": "Network activity",
-    "value": "212.103.26.10|55000",
-    "to_ids": false,
-    "deleted": true,
-    "distribution": "5",
-    "timestamp": "1796310454",
-    "first_seen": "2026-09-07T12:35:10+00:00",
-    "last_seen": "2026-12-01T07:48:22+00:00",
-    "comment": "Havoc c2; confidence 90; last verified live 2026-12-01T07:48:22Z; expires 2026-12-15T07:48:22Z; no longer observed since 2026-12-03T15:07:34Z",
-    "Tag": [
-     {
-      "name": "estimative-language:likelihood-probability=\"very-likely\""
-     }
-    ]
-   },
-   {
     "uuid": "0742e4b1-e177-57b2-8add-f8018458344e",
     "type": "ip-dst|port",
     "category": "Network activity",
@@ -3983,7 +3947,7 @@
     "to_ids": false,
     "deleted": false,
     "distribution": "5",
-    "timestamp": "1788784510",
+    "timestamp": "1788879774",
     "comment": "Malpedia: win.havoc"
    }
   ]
